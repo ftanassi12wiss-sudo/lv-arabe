@@ -1,0 +1,87 @@
+/* =====================================================================
+   PROGRESSION DE L'ANNÉE — c'est le seul fichier à modifier.
+   Il sert à la page d'accueil ET à la barre de navigation des activités
+   (boutons précédent / suivant : l'ordre suit celui de cette liste).
+   Pour ajouter un cours : ajouter une ressource dans "res" de la bonne
+   séquence. Une séquence sans ressource s'affiche « قريبًا » (à venir).
+   Les séquences AVANT le cours actuel qui n'ont pas de ressource
+   s'affichent « أُنجز في القسم » (fait en classe).
+   type : "fiche" (ورقة عمل), "jeu" (لعبة), "eval" (تقييم), "lien"
+   acts : activités langagières de la fiche (affichées en étiquettes)
+   ===================================================================== */
+window.NIVEAUX = [
+ { id:"3e", ar:"القسم الثّالث", fr:"Troisième", couleur:"var(--bleu)",
+   axes:[
+    { ar:"المدرسة والمجتمع", fr:"École et société", seqs:[
+      { ar:"المدرسة الكلاسيكيّة (العتيقة)", fr:"L'école classique dans le monde arabe", res:[
+        { type:"fiche", ar:"ورقة العمل: المدرسة الكلاسيكيّة، طه حسين", href:"3e-fiche-ecole-classique.html",
+          acts:["نشاط تمهيديّ","فهم المسموع","فهم المكتوب","الإنتاج الكتابيّ"] },
+        { type:"jeu", ar:"لعبة المعجم: المحارب، المدرسة العتيقة", href:"3e-jeu-guerrier.html", acts:["المعجم"] } ]},
+      { ar:"المدرسة الحديثة", fr:"L'école moderne", res:[] },
+      { ar:"الأنشطة المدرسيّة صدى للحياة الاجتماعيّة", fr:"Les évènements organisés à l'école : l'écho de la vie sociale", res:[] },
+      { ar:"اكتشاف عالم المهن (بطاقة التّربّص)", fr:"Découverte du monde des métiers (fiche du stage en 3e)", res:[] } ]},
+    { ar:"اللّغات", fr:"Langages", seqs:[
+      { ar:"الفنّ: مدرسة تونس في الرّسم", fr:"L'art : l'école de Tunis en peinture", res:[] },
+      { ar:"الغرافيتي", fr:"Le graffiti", res:[] },
+      { ar:"الشّعر: الغزل", fr:"La poésie : discours amoureux", res:[] },
+      { ar:"الموسيقى لغة كونيّة: الأناشيد الوطنيّة والأغنية العربيّة الكلاسيكيّة والمعاصرة", fr:"La musique : langage universel", res:[] },
+      { ar:"الفنّ الملتزم: الموسيقى والمسرح والكاريكاتير", fr:"L'art engagé : musique, théâtre, caricature", res:[] } ]},
+    { ar:"لقاءات مع ثقافات أخرى", fr:"Rencontres avec d'autres cultures", seqs:[
+      { ar:"الإرث العربيّ في صقلّية: العمارة والطّبخ واللّغة والعادات", fr:"L'héritage arabe en Sicile", res:[] },
+      { ar:"أعلام الحضارة العربيّة: ابن سينا، أبو بكر الرّازي، ابن الهيثم، ابن الجزّار", fr:"Figures emblématiques de la civilisation arabe", res:[] },
+      { ar:"الحقب التّاريخيّة: العصر الجاهليّ، العصر الأمويّ، العصر العبّاسيّ", fr:"Les périodes historiques", res:[] } ]},
+    { ar:"الأسفار والهجرات", fr:"Voyages et migrations", seqs:[
+      { ar:"الهجرة السّرّيّة", fr:"La migration clandestine", res:[] },
+      { ar:"الهجرة المعكوسة: من إيطاليا إلى تونس", fr:"La migration inversée : de l'Italie à la Tunisie", res:[] },
+      { ar:"هجرة الأدمغة", fr:"L'exode des cerveaux", res:[] } ]}
+   ]},
+ { id:"premiere", ar:"القسم الأوّل", fr:"Première", couleur:"var(--vert)",
+   axes:[
+    { ar:"هويّات وتبادلات", fr:"Identités et échanges", seqs:[
+      { ar:"الإمارات العربيّة المتّحدة وتحدّيات التّعدّد الثّقافيّ", fr:"Les Émirats arabes unis et les défis du multiculturalisme", res:[] },
+      { ar:"المدن العربيّة ذات الهويّات المتعدّدة", fr:"Les villes arabes aux identités multiples", res:[
+        { type:"fiche", ar:"ورقة العمل: الدار البيضاء، مدينة تجمع العالم", href:"villes-arabes-fiche.html",
+          acts:["فهم المسموع","فهم المكتوب"] },
+        { type:"jeu", ar:"لعبة المعجم: المحارب، الرباط", href:"rabat-jeu-guerrier.html", acts:["المعجم"] } ]} ]},
+    { ar:"التّنوّع والإدماج", fr:"Diversité et inclusion", seqs:[
+      { ar:"مطابخ العالم: سبيل إلى الإدماج والعيش المشترك في العالم العربيّ", fr:"Les cuisines du monde, vecteur d'inclusion et du vivre ensemble", res:[] },
+      { ar:"إعادة الاعتبار إلى الأحياء المهمّشة وسكّانها: أيّ مبادرات وأيّ فاعلين؟", fr:"Réhabiliter les quartiers marginalisés et leurs habitants", res:[] } ]},
+    { ar:"الفنّ والسّلطة", fr:"Art et pouvoir", seqs:[
+      { ar:"المسرح السّاخر في العالم العربيّ: بين الهزل والجدّ", fr:"Le théâtre satirique dans le monde arabe : entre le Hazl et le Jidd", res:[] },
+      { ar:"مغنّون وشعراء وساسة: سلطة الصّوت", fr:"Chanteurs, poètes, hommes politiques : le pouvoir de la voix", res:[] } ]},
+    { ar:"الابتكارات العلميّة والمسؤوليّة", fr:"Innovations scientifiques et responsabilité", seqs:[
+      { ar:"مدينة الغد في العالم العربيّ: بين الابتكار والمسؤوليّة", fr:"La ville de demain dans le monde arabe", res:[] },
+      { ar:"كيف ننقل اكتشافات العصر الذّهبيّ للحضارة العربيّة الإسلاميّة إلى أجيال اليوم؟", fr:"Transmettre les découvertes scientifiques de l'Âge d'or", res:[] } ]},
+    { ar:"الإنسان والطّبيعة", fr:"L'être humain et la nature", seqs:[
+      { ar:"الحدائق في العالم العربيّ: تقليد مستمرّ؟", fr:"Les jardins dans le monde arabe : une tradition qui se perpétue ?", res:[] },
+      { ar:"الزّيتون والأرغان: بين الرّمز والمصلحة الاقتصاديّة", fr:"L'olivier, l'arganier, entre symbole et intérêt économique", res:[] } ]},
+    { ar:"ثلاثة بلدان مغاربيّة: تاريخ متقاطع بين معلم وشخصيّة رمزيّة", fr:"Focale sur trois pays du Maghreb", seqs:[
+      { ar:"المغرب: قصر البديع بمرّاكش والسّلطان أحمد المنصور", fr:"Maroc : le Palais El Badi' et le Sultan Ahmed al-Mansour", res:[] },
+      { ar:"جامعة القرويّين ودور فاطمة الفهريّة", fr:"L'Université Al Quaraouiyine et le rôle de Fatima al-Fihriya", res:[] } ]}
+   ]},
+ { id:"terminale", ar:"القسم النّهائيّ", fr:"Terminale", couleur:"var(--ocre)",
+   axes:[
+    { ar:"الفضاء العامّ والفضاء الخاصّ", fr:"Espace privé et espace public", seqs:[
+      { ar:"العمل عن بُعد في العالم العربيّ: طريق إلى التّحرّر؟", fr:"Le travail à distance dans le monde arabe : une voie d'émancipation ?", res:[] },
+      { ar:"مشاهير في عالمَي السّياسة والفنّ: بين الحياة الخاصّة والحياة العامّة", fr:"Célébrités politiques et artistiques entre vie privée et vie publique", res:[
+        { type:"fiche", ar:"ورقة العمل: الفضاء العامّ والفضاء الخاصّ", href:"terminale-fiche-espace-public-prive.html",
+          acts:["التّعبير الشّفويّ","فهم المسموع","فهم المكتوب","الإنتاج الكتابيّ"] },
+        { type:"jeu", ar:"لعبة المعجم: المحارب، الفضاء العامّ والخاصّ", href:"terminale-jeu-guerrier.html", acts:["المعجم"] } ]} ]},
+    { ar:"الإقليم والذّاكرة", fr:"Territoire et mémoire", seqs:[
+      { ar:"تراث دُمّر ثمّ أُعيد بناؤه: هل نعيد بناءه كما كان؟", fr:"Patrimoine détruit et reconstruit", res:[] },
+      { ar:"ماذا بقي من الأندلس في الذّاكرة الجماعيّة والفنون؟", fr:"Que reste-t-il d'Al-Andalus dans la mémoire collective et les arts ?", res:[] } ]},
+    { ar:"الخيال والواقع", fr:"Fictions et réalités", seqs:[
+      { ar:"المسلسلات مرآةً للواقع الاجتماعيّ في العالم العربيّ", fr:"Les séries, reflets des réalités sociales du monde arabe", res:[] },
+      { ar:"صناعة الأبطال والبطلات في العالم العربيّ", fr:"La fabrique des héros et des héroïnes dans le monde arabe", res:[] } ]},
+    { ar:"رهانات التّواصل وأشكاله", fr:"Enjeux et formes de la communication", seqs:[
+      { ar:"انتقال ألفاظ الفلسفة العربيّة ومفاهيمها", fr:"La circulation des mots et des concepts de la philosophie arabe", res:[] },
+      { ar:"الصّورة النّمطيّة والمعيار الاجتماعيّ في الإشهار العربيّ", fr:"Le stéréotype et la norme sociale dans les publicités arabes", res:[] } ]},
+    { ar:"المواطنة والعوالم الافتراضيّة", fr:"Citoyenneté et mondes virtuels", seqs:[
+      { ar:"حين تهزّ حركة #MeToo العالم العربيّ", fr:"Quand #Metoo secoue le monde arabe", res:[] },
+      { ar:"المؤثّرون في العالم العربيّ", fr:"Influenceurs du monde arabe", res:[] } ]},
+    { ar:"مصر ولبنان: إبداع أدبيّ وفنّيّ يواكب تقلّبات التّاريخ", fr:"Focale sur l'Égypte et le Liban", seqs:[
+      { ar:"العمارة إطارًا روائيًّا لتصوير المجتمعات", fr:"L'immeuble, un cadre romanesque privilégié pour dépeindre les sociétés", res:[] },
+      { ar:"المشهد الفنّيّ المعاصر في لبنان ومصر", fr:"La scène artistique contemporaine au Liban et en Égypte", res:[] } ]}
+   ]}
+];
+/* ===================================================================== */
