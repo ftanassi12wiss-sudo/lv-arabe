@@ -244,7 +244,8 @@ dialog[open]{animation:ouvre .28s cubic-bezier(.2,.7,.3,1)}
 
 <dialog id="fenetre" aria-labelledby="d-titre"></dialog>
 
-<script src="progression.js"></script>
+<!-- progression.js toujours rechargé (pas de version en cache après une modification) -->
+<script>document.write('<script src="progression.js?v='+Date.now()+'"><\/script>')</script>
 <script>
 const NIVEAUX = window.NIVEAUX;
 
