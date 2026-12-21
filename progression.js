@@ -17,12 +17,18 @@ window.NIVEAUX = [
         { type:"fiche", ar:"ورقة العمل: المدرسة الكلاسيكيّة، طه حسين", href:"3e-fiche-ecole-classique.html",
           acts:["نشاط تمهيديّ","فهم المسموع","فهم المكتوب","الإنتاج الكتابيّ"] },
         { type:"jeu", ar:"لعبة المعجم: المحارب، المدرسة العتيقة", href:"3e-jeu-guerrier.html", acts:["المعجم"] } ]},
-      { ar:"المدرسة الحديثة", fr:"L'école moderne", res:[] },
+      { ar:"المدرسة الحديثة", fr:"L'école moderne", res:[
+        { type:"fiche", ar:"ورقة العمل: المدرسة الحديثة، مدرستي", href:"3e-fiche-ecole-moderne.html",
+          acts:["فهم المسموع","فهم المكتوب","الإنتاج الكتابيّ"] },
+        { type:"fiche", ar:"بطاقة المعجم: معجمي لوصف مدرستي", href:"3e-fiche-lexique-ecole.html",
+          acts:["المعجم","الإنتاج الكتابيّ"] } ]},
       { ar:"الأنشطة المدرسيّة صدى للحياة الاجتماعيّة", fr:"Les évènements organisés à l'école : l'écho de la vie sociale", res:[] },
       { ar:"اكتشاف عالم المهن (بطاقة التّربّص)", fr:"Découverte du monde des métiers (fiche du stage en 3e)", res:[] } ]},
     { ar:"اللّغات", fr:"Langages", seqs:[
       { ar:"الفنّ: مدرسة تونس في الرّسم", fr:"L'art : l'école de Tunis en peinture", res:[] },
-      { ar:"الغرافيتي", fr:"Le graffiti", res:[] },
+      { ar:"الغرافيتي", fr:"Le graffiti", res:[
+        { type:"fiche", ar:"ورقة العمل: الغرافيتي، فنّ التّعبير والتّمرّد", href:"3e-fiche-graffiti.html",
+          acts:["فهم المكتوب","أتوسّع","الإنتاج الكتابيّ"] } ]},
       { ar:"الشّعر: الغزل", fr:"La poésie : discours amoureux", res:[] },
       { ar:"الموسيقى لغة كونيّة: الأناشيد الوطنيّة والأغنية العربيّة الكلاسيكيّة والمعاصرة", fr:"La musique : langage universel", res:[] },
       { ar:"الفنّ الملتزم: الموسيقى والمسرح والكاريكاتير", fr:"L'art engagé : musique, théâtre, caricature", res:[] } ]},

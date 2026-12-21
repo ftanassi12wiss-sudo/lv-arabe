@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>معجمي لوصف مدرستي - القسم الثّالث</title><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#f4f6f9;--card:#fff;--tx:#2b2b2b;--mut:#6b7785}
+@media (prefers-color-scheme:dark){:root{--bg:#15191d;--card:#1f252b;--tx:#e6e9ec;--mut:#9aa6b2}}
+*{box-sizing:border-box}
+body{font-family:'Tajawal',sans-serif,Arial;background:var(--bg);color:var(--tx);margin:0;padding:20px;padding-top:calc(20px + env(safe-area-inset-top,0));line-height:1.6}
+.wrap{max-width:1000px;margin:0 auto}
+.hero{background:linear-gradient(120deg,#1b3a63,#2f7fc1);color:#fff;border-radius:16px;padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;box-shadow:0 10px 30px -10px #1b3a6380}
+.hero h1{margin:0;font-size:30px}.hero p{margin:4px 0 0;opacity:.9}
+.hero .fr{direction:ltr;text-align:left;opacity:.85;font-size:15px}
+h2{font-size:21px;margin:28px 0 12px;padding-bottom:8px;border-bottom:3px solid #1b3a63;display:flex;align-items:center;gap:8px}
+:root .h2n{display:inline-flex;width:30px;height:30px;border:2px solid currentColor;border-radius:50%;align-items:center;justify-content:center;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+.esp{border:2px solid var(--c);border-radius:12px;overflow:hidden;background:var(--card)}
+.esp .t{background:var(--c);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:8px 14px}
+.esp .t b{font-size:19px}.esp .t span{direction:ltr;font-size:14px;opacity:.9}
+.chips{display:flex;flex-wrap:wrap;gap:7px;padding:12px}
+.chip{all:unset;cursor:pointer;border:2px solid var(--c);color:var(--c);border-radius:20px;padding:3px 12px;font-weight:700;font-size:16px;background:var(--card);transition:.15s}
+.chip:hover,.chip:focus-visible{background:var(--c);color:#fff}
+.chip.on{background:var(--c);color:#fff}
+@media (prefers-color-scheme:dark){.chip{filter:brightness(1.35)}.chip.on,.chip:hover{filter:none}}
+.box{border:2px solid var(--c);border-radius:12px;background:var(--card);padding:12px 14px}
+.box h3{margin:0;color:var(--c);font-size:19px}
+.box .chips{padding:10px 0 4px}
+.box small{color:var(--mut);font-size:15px}
+.regle{margin-top:18px;border:2px dashed #e0a526;background:#fff9ea;color:#3a3020;border-radius:12px;padding:14px 18px}
+.regle p{margin:6px 0}
+.regle mark{background:#ffe7a3;border-radius:4px;padding:0 5px;color:inherit}
+.bas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+@media (max-width:700px){.bas{grid-template-columns:1fr}}
+.plan{border:2px solid #e08a1e;border-radius:12px;padding:14px 18px;background:var(--card)}
+.plan h3{margin:0 0 8px;color:#c0701a}.plan p{margin:5px 0}
+.debut{border-right:6px solid #27ae60;background:#eaf7ef;color:#21402c;border-radius:12px;padding:14px 18px}
+.debut h3{margin:0 0 8px}
+.debut mark{background:#c9efd6;border-radius:4px;padding:0 4px;color:inherit}
+.panier{position:sticky;top:10px;z-index:5;margin:18px 0 0;background:var(--card);border:2px solid #1b3a63;border-radius:12px;padding:10px 14px;display:none}
+.panier.vis{display:block}
+.panier .l{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.panier b{color:#2f7fc1}
+.panier output{display:block;margin-top:6px;font-size:18px;min-height:28px}
+.panier button{font:700 14px 'Tajawal',sans-serif;border:none;border-radius:8px;padding:6px 12px;cursor:pointer;background:#1b3a63;color:#fff}
+.panier button.vide{background:#c0392b}
+.aide{color:var(--mut);font-size:15px;margin:10px 0 0}
+.btn-print{display:block;width:100%;margin-top:22px;background:#2ecc71;color:#fff;border:none;padding:14px;border-radius:10px;font:700 18px 'Tajawal',sans-serif;cursor:pointer}
+@media print{body{background:#fff;padding:0;font-size:12px}.panier,.btn-print,.aide{display:none!important}.esp,.box,.regle,.plan,.debut{break-inside:avoid}.chip{padding:1px 8px;font-size:13px}.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}.esp .t{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body><div class="wrap">
+<div class="hero"><div><h1>🏫 معجمي لوصف مدرستي</h1><p>نشاط الإنتاج الكتابيّ : أصف مدرستي يوم الدّخول المدرسيّ</p></div><div class="fr">Fiche lexique · 3e<br>Décrire mon école à la rentrée</div></div>
+<p class="aide">👆 انقر على الكلمات لتجمعها في «كلماتي»، ثمّ استعملها في فقرتك.</p>
+<div class="panier" id="panier"><div class="l"><b>🧺 كلماتي</b><span><button type="button" id="copier">📋 نسخ</button> <button type="button" class="vide" id="vider">🗑️ مسح</button></span></div><output id="sortie"></output></div>
+
+<h2><span class="h2n">1</span> الفضاءات وصفاتها</h2>
+<div class="grid">
+<div class="esp" style="--c:#e04b3c"><div class="t"><b>🚪 بوّابة</b><span lang="fr">le portail</span></div><div class="chips"><button type="button" class="chip">ضخمة</button><button type="button" class="chip">كبيرة</button><button type="button" class="chip">عالية</button><button type="button" class="chip">حديديّة</button><button type="button" class="chip">مفتوحة</button><button type="button" class="chip">مزخرفة</button></div></div><div class="esp" style="--c:#2f80c4"><div class="t"><b>🏟️ ساحة</b><span lang="fr">la cour</span></div><div class="chips"><button type="button" class="chip">واسعة</button><button type="button" class="chip">فسيحة</button><button type="button" class="chip">نظيفة</button><button type="button" class="chip">مزدحمة</button><button type="button" class="chip">مشمسة</button><button type="button" class="chip">صاخبة</button></div></div><div class="esp" style="--c:#22a35a"><div class="t"><b>🏫 مبنى</b><span lang="fr">le bâtiment</span></div><div class="chips"><button type="button" class="chip">ضخم</button><button type="button" class="chip">حديث</button><button type="button" class="chip">عتيق</button><button type="button" class="chip">جميل</button><button type="button" class="chip">متعدّد الطّوابق</button></div></div><div class="esp" style="--c:#8e44ad"><div class="t"><b>📚 قاعة الدّرس</b><span lang="fr">la salle de classe</span></div><div class="chips"><button type="button" class="chip">مضيئة</button><button type="button" class="chip">واسعة</button><button type="button" class="chip">نظيفة</button><button type="button" class="chip">مرتّبة</button><button type="button" class="chip">دافئة</button><button type="button" class="chip">ضيّقة</button></div></div><div class="esp" style="--c:#d68910"><div class="t"><b>📖 مكتبة</b><span lang="fr">la bibliothèque</span></div><div class="chips"><button type="button" class="chip">هادئة</button><button type="button" class="chip">منظّمة</button><button type="button" class="chip">غنيّة بالكتب</button><button type="button" class="chip">مريحة</button><button type="button" class="chip">واسعة</button></div></div><div class="esp" style="--c:#17a085"><div class="t"><b>🍽️ قاعة الطّعام</b><span lang="fr">la cantine</span></div><div class="chips"><button type="button" class="chip">كبيرة</button><button type="button" class="chip">نظيفة</button><button type="button" class="chip">مزدحمة</button><button type="button" class="chip">منظّمة</button><button type="button" class="chip">صاخبة</button></div></div><div class="esp" style="--c:#c2185b"><div class="t"><b>⚽ ملعب</b><span lang="fr">le terrain de sport</span></div><div class="chips"><button type="button" class="chip">فسيح</button><button type="button" class="chip">أخضر</button><button type="button" class="chip">مجهّز</button><button type="button" class="chip">مفتوح</button><button type="button" class="chip">كبير</button></div></div><div class="esp" style="--c:#e04b3c"><div class="t"><b>🔬 مخبر</b><span lang="fr">le laboratoire</span></div><div class="chips"><button type="button" class="chip">مجهّز</button><button type="button" class="chip">حديث</button><button type="button" class="chip">نظيف</button><button type="button" class="chip">منظّم</button><button type="button" class="chip">هادئ</button></div></div><div class="esp" style="--c:#2f80c4"><div class="t"><b>💻 قاعة الإعلاميّة</b><span lang="fr">la salle d’informatique</span></div><div class="chips"><button type="button" class="chip">حديثة</button><button type="button" class="chip">مجهّزة</button><button type="button" class="chip">هادئة</button><button type="button" class="chip">باردة</button><button type="button" class="chip">نظيفة</button></div></div><div class="esp" style="--c:#22a35a"><div class="t"><b>🚶 ممرّ</b><span lang="fr">le couloir</span></div><div class="chips"><button type="button" class="chip">طويل</button><button type="button" class="chip">ضيّق</button><button type="button" class="chip">مضيء</button><button type="button" class="chip">هادئ</button><button type="button" class="chip">نظيف</button></div></div><div class="esp" style="--c:#8e44ad"><div class="t"><b>🌳 حديقة</b><span lang="fr">le jardin</span></div><div class="chips"><button type="button" class="chip">خضراء</button><button type="button" class="chip">جميلة</button><button type="button" class="chip">هادئة</button><button type="button" class="chip">مزهرة</button><button type="button" class="chip">واسعة</button></div></div><div class="esp" style="--c:#d68910"><div class="t"><b>🌲 أشجار</b><span lang="fr">les arbres</span></div><div class="chips"><button type="button" class="chip">عالية</button><button type="button" class="chip">وارفة</button><button type="button" class="chip">خضراء</button><button type="button" class="chip">ظليلة</button><button type="button" class="chip">كثيفة</button></div></div><div class="esp" style="--c:#17a085"><div class="t"><b>🏢 إدارة</b><span lang="fr">l’administration</span></div><div class="chips"><button type="button" class="chip">مرتّبة</button><button type="button" class="chip">هادئة</button><button type="button" class="chip">أنيقة</button><button type="button" class="chip">مضيئة</button><button type="button" class="chip">صغيرة</button></div></div><div class="esp" style="--c:#c2185b"><div class="t"><b>🎭 قاعة الفنون</b><span lang="fr">la salle d’arts</span></div><div class="chips"><button type="button" class="chip">واسعة</button><button type="button" class="chip">ملوّنة</button><button type="button" class="chip">جميلة</button><button type="button" class="chip">مجهّزة</button><button type="button" class="chip">مبدعة</button></div></div>
+</div>
+
+<h2><span class="h2n">2</span> أدوات تساعدني على الكتابة</h2>
+<div class="grid">
+<div class="box" style="--c:#c2185b"><h3>😊 التّلاميذ والأجواء</h3><div class="chips"><button type="button" class="chip">فرحون</button><button type="button" class="chip">متحمّسون</button><button type="button" class="chip">متوتّرون</button><button type="button" class="chip">مشتاقون</button><button type="button" class="chip">هادئون</button><button type="button" class="chip">نشيطون</button></div><small>الجوّ : </small><div class="chips"><button type="button" class="chip">حيويّ</button><button type="button" class="chip">صاخب</button><button type="button" class="chip">ممتع</button><button type="button" class="chip">دافئ</button><button type="button" class="chip">مزدحم</button></div></div><div class="box" style="--c:#2f80c4"><h3>✍️ أفعال مفيدة</h3><div class="chips"><button type="button" class="chip">أصف</button><button type="button" class="chip">أرى</button><button type="button" class="chip">أدخل</button><button type="button" class="chip">أجد</button><button type="button" class="chip">أشعر بـ</button><button type="button" class="chip">تقع</button><button type="button" class="chip">تضمّ</button><button type="button" class="chip">يحيط بـ</button><button type="button" class="chip">تتّسع لـ</button><button type="button" class="chip">أستقبل</button></div></div><div class="box" style="--c:#17a085"><h3>📍 أين؟ (ظروف المكان)</h3><div class="chips"><button type="button" class="chip">أمام</button><button type="button" class="chip">خلف</button><button type="button" class="chip">بجانب</button><button type="button" class="chip">قرب</button><button type="button" class="chip">بين</button><button type="button" class="chip">وسط</button><button type="button" class="chip">على يمين</button><button type="button" class="chip">على يسار</button><button type="button" class="chip">فوق</button><button type="button" class="chip">تحت</button><button type="button" class="chip">على بُعد</button></div></div><div class="box" style="--c:#8e44ad"><h3>🔗 روابط الوصف</h3><div class="chips"><button type="button" class="chip">أوّلًا</button><button type="button" class="chip">ثمّ</button><button type="button" class="chip">بعد ذلك</button><button type="button" class="chip">كذلك</button><button type="button" class="chip">أيضًا</button><button type="button" class="chip">بالإضافة إلى</button><button type="button" class="chip">لكنّ</button><button type="button" class="chip">أخيرًا</button><button type="button" class="chip">خلاصة القول</button></div></div>
+</div>
+
+<div class="regle"><p>⭐ <b>قاعدة النّعت :</b> النّعت يطابق المنعوت في الجنس والعدد والتّعريف.</p>
+<p>🔹 مفرد مذكّر : <mark>مبنى ضخم</mark> · مفرد مؤنّث : <mark>ساحة واسعة</mark> · مثنّى : <mark>قاعتان نظيفتان</mark> · جمع المذكّر السّالم : <mark>تلاميذ فرحون</mark></p>
+<p>🔹 جمع غير العاقل ← النّعت مفرد مؤنّث : <mark>أشجار عالية</mark> · <mark>قاعات واسعة</mark> · <mark>ممرّات طويلة</mark></p></div>
+
+<div class="bas">
+<div class="plan"><h3>🧭 خطّة فقرتي</h3><p>① <b>المقدّمة :</b> متى وصلتُ؟ وبماذا شعرتُ؟</p><p>② <b>الوصف :</b> البوّابة ← السّاحة ← المبنى ← القاعات.</p><p>③ <b>الخاتمة :</b> رأيي في مدرستي.</p></div>
+<div class="debut"><h3>🌱 جملة تُعينني على البدء :</h3>«في صباح يوم الدّخول المدرسيّ، استقبلتني <mark>بوّابة ضخمة</mark>، وخلفها <mark>ساحة واسعة</mark>، وشعرتُ بـ...»</div>
+</div>
+<p class="aide" style="margin-top:14px">✍️ <a href="3e-fiche-ecole-moderne.html">العودة إلى ورقة العمل: المدرسة الحديثة (الإنتاج الكتابيّ)</a></p>
+<button type="button" class="btn-print" onclick="window.print()">🖨️ طباعة البطاقة / حفظها كملفّ PDF</button>
+</div><script>
+var mots=[],sortie=document.getElementById('sortie'),panier=document.getElementById('panier');
+function maj(){sortie.textContent=mots.join(' · ');panier.classList.toggle('vis',mots.length>0)}
+document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){
+var t=b.textContent.trim(),i=mots.indexOf(t);if(i<0){mots.push(t);b.classList.add('on')}else{mots.splice(i,1);b.classList.remove('on')}maj()})});
+document.getElementById('vider').onclick=function(){mots=[];document.querySelectorAll('.chip.on').forEach(function(b){b.classList.remove('on')});maj()};
+document.getElementById('copier').onclick=function(){try{navigator.clipboard.writeText(mots.join('، '));this.textContent='✅ نُسخت'}catch(e){}};
+</script><script src="progression.js"></script><script src="nav.js"></script>
+</body></html>
