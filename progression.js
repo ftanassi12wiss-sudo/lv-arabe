@@ -56,7 +56,7 @@ window.NIVEAUX = [
         { type:"fiche", ar:"ورقة العمل: الدار البيضاء، مدينة تجمع العالم", href:"villes-arabes-fiche.html",
           acts:["فهم المسموع","فهم المكتوب"] },
         { type:"jeu", ar:"لعبة المعجم: المحارب، الرباط", href:"rabat-jeu-guerrier.html", acts:["المعجم"] } ]} ]},
-    { ar:"التّنوّع والإدماج", fr:"Diversité et inclusion", seqs:[
+    { ar:"التّعدّديّة والإدماج", fr:"Diversité et inclusion", seqs:[
       { ar:"مطابخ العالم: سبيل إلى الإدماج والعيش المشترك في العالم العربيّ", fr:"Les cuisines du monde, vecteur d'inclusion et du vivre ensemble", res:[
         { type:"fiche", ar:"ورقة العمل: المائدة العربيّة، تنوّع الثّقافات وكرم الضّيافة", href:"premiere-fiche-mesa.html",
           acts:["فهم المسموع","فهم المكتوب","الإنتاج الكتابيّ"] } ]},
@@ -64,7 +64,7 @@ window.NIVEAUX = [
     { ar:"الفنّ والسّلطة", fr:"Art et pouvoir", seqs:[
       { ar:"المسرح السّاخر في العالم العربيّ: بين الهزل والجدّ", fr:"Le théâtre satirique dans le monde arabe : entre le Hazl et le Jidd", res:[] },
       { ar:"مغنّون وشعراء وساسة: سلطة الصّوت", fr:"Chanteurs, poètes, hommes politiques : le pouvoir de la voix", res:[] } ]},
-    { ar:"الابتكارات العلميّة والمسؤوليّة", fr:"Innovations scientifiques et responsabilité", seqs:[
+    { ar:"مسؤوليّتنا تجاه الابتكارات العلميّة", fr:"Innovations scientifiques et responsabilité", seqs:[
       { ar:"مدينة الغد في العالم العربيّ: بين الابتكار والمسؤوليّة", fr:"La ville de demain dans le monde arabe", res:[] },
       { ar:"كيف ننقل اكتشافات العصر الذّهبيّ للحضارة العربيّة الإسلاميّة إلى أجيال اليوم؟", fr:"Transmettre les découvertes scientifiques de l'Âge d'or", res:[] } ]},
     { ar:"الإنسان والطّبيعة", fr:"L'être humain et la nature", seqs:[
