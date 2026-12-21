@@ -37,7 +37,7 @@ window.NIVEAUX = [
       { ar:"الإرث العربيّ في صقلّية: العمارة والطّبخ واللّغة والعادات", fr:"L'héritage arabe en Sicile", res:[] },
       { ar:"أعلام الحضارة العربيّة: ابن سينا، أبو بكر الرّازي، ابن الهيثم، ابن الجزّار", fr:"Figures emblématiques de la civilisation arabe", res:[] },
       { ar:"الحقب التّاريخيّة: العصر الجاهليّ، العصر الأمويّ، العصر العبّاسيّ", fr:"Les périodes historiques", res:[] } ]},
-    { ar:"الأسفار والهجرات", fr:"Voyages et migrations", seqs:[
+    { ar:"السّفر والهجرة", fr:"Voyages et migrations", seqs:[
       { ar:"الهجرة السّرّيّة", fr:"La migration clandestine", res:[] },
       { ar:"الهجرة المعكوسة: من إيطاليا إلى تونس", fr:"La migration inversée : de l'Italie à la Tunisie", res:[] },
       { ar:"هجرة الأدمغة", fr:"L'exode des cerveaux", res:[] } ]}
