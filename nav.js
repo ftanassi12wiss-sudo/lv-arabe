@@ -21,10 +21,18 @@
     });
   });
 
+  // Page « outil » (méthodologie...) : fragment indépendant, sans précédent / suivant
+  var outil = false;
+  if (!niveau) NIVEAUX.forEach(function (n) {
+    (n.outils ? n.outils.res : []).forEach(function (r) {
+      if (!niveau && r.href === fichier) { niveau = n; outil = true; }
+    });
+  });
+
   var accueil = "index.html";
-  var prec = niveau && pos > 0 ? liste[pos - 1] : null;
-  var suiv = niveau && pos < liste.length - 1 ? liste[pos + 1] : null;
-  var lienNiveau = niveau ? accueil + "#" + niveau.id + "-axe-" + (liste[pos].axe + 1) : accueil;
+  var prec = niveau && !outil && pos > 0 ? liste[pos - 1] : null;
+  var suiv = niveau && !outil && pos < liste.length - 1 ? liste[pos + 1] : null;
+  var lienNiveau = !niveau ? accueil : outil ? accueil + "#" + niveau.id + "-outils" : accueil + "#" + niveau.id + "-axe-" + (liste[pos].axe + 1);
   var nomNiveau = niveau ? niveau.ar : "الصّفحة الرّئيسيّة";
 
   var ico = {

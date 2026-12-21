@@ -6,7 +6,8 @@
    séquence. Une séquence sans ressource s'affiche « قريبًا » (à venir).
    Les séquences AVANT le cours actuel qui n'ont pas de ressource
    s'affichent « أُنجز في القسم » (fait en classe).
-   type : "fiche" (ورقة عمل), "jeu" (لعبة), "eval" (تقييم), "lien"
+   type : "fiche" (ورقة عمل), "jeu" (لعبة), "eval" (تقييم), "methodo" (منهجيّة), "lien"
+   outils (facultatif, par niveau) : fragment « أدوات منهجيّة » indépendant des axes
    acts : activités langagières de la fiche (affichées en étiquettes)
    ===================================================================== */
 window.NIVEAUX = [
@@ -42,15 +43,23 @@ window.NIVEAUX = [
       { ar:"هجرة الأدمغة", fr:"L'exode des cerveaux", res:[] } ]}
    ]},
  { id:"premiere", ar:"القسم الأوّل", fr:"Première", couleur:"var(--vert)",
+   /* outils : fragment indépendant des axes (méthodologie, fiches-outils) */
+   outils:{ ar:"أدوات منهجيّة", fr:"Méthodologie", res:[
+     { type:"methodo", ar:"منهجيّة التّقرير (Compte rendu) وجدول أدوات الرّبط", href:"premiere-methodologie-compte-rendu.html",
+       acts:["التّقديم","الجوهر","الخلاصة","أدوات الرّبط"] } ]},
    axes:[
     { ar:"هويّات وتبادلات", fr:"Identités et échanges", seqs:[
-      { ar:"الإمارات العربيّة المتّحدة وتحدّيات التّعدّد الثّقافيّ", fr:"Les Émirats arabes unis et les défis du multiculturalisme", res:[] },
+      { ar:"الإمارات العربيّة المتّحدة وتحدّيات التّعدّد الثّقافيّ", fr:"Les Émirats arabes unis et les défis du multiculturalisme", res:[
+        { type:"fiche", ar:"ورقة العمل: التّنوّع الثّقافيّ في الإمارات، قوّة اندماج وتعايش", href:"premiere-fiche-emirats.html",
+          acts:["فهم المكتوب","المعجم"] } ]},
       { ar:"المدن العربيّة ذات الهويّات المتعدّدة", fr:"Les villes arabes aux identités multiples", res:[
         { type:"fiche", ar:"ورقة العمل: الدار البيضاء، مدينة تجمع العالم", href:"villes-arabes-fiche.html",
           acts:["فهم المسموع","فهم المكتوب"] },
         { type:"jeu", ar:"لعبة المعجم: المحارب، الرباط", href:"rabat-jeu-guerrier.html", acts:["المعجم"] } ]} ]},
     { ar:"التّنوّع والإدماج", fr:"Diversité et inclusion", seqs:[
-      { ar:"مطابخ العالم: سبيل إلى الإدماج والعيش المشترك في العالم العربيّ", fr:"Les cuisines du monde, vecteur d'inclusion et du vivre ensemble", res:[] },
+      { ar:"مطابخ العالم: سبيل إلى الإدماج والعيش المشترك في العالم العربيّ", fr:"Les cuisines du monde, vecteur d'inclusion et du vivre ensemble", res:[
+        { type:"fiche", ar:"ورقة العمل: المائدة العربيّة، تنوّع الثّقافات وكرم الضّيافة", href:"premiere-fiche-mesa.html",
+          acts:["فهم المسموع","فهم المكتوب","الإنتاج الكتابيّ"] } ]},
       { ar:"إعادة الاعتبار إلى الأحياء المهمّشة وسكّانها: أيّ مبادرات وأيّ فاعلين؟", fr:"Réhabiliter les quartiers marginalisés et leurs habitants", res:[] } ]},
     { ar:"الفنّ والسّلطة", fr:"Art et pouvoir", seqs:[
       { ar:"المسرح السّاخر في العالم العربيّ: بين الهزل والجدّ", fr:"Le théâtre satirique dans le monde arabe : entre le Hazl et le Jidd", res:[] },
