@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>ما الأفضل للعمل: المنزل أم المكتب؟ - القسم النّهائيّ</title><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet"><style>
+
+:root{--p:#2c3e50;--s:#3498db;--l:#ecf0f1;--ok:#2ecc71;--bg:#f8f9fa;--card:#fff;--tx:#333;--in:#fafbfc}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#15191d;--card:#1f252b;--tx:#e6e9ec;--l:#34404a;--in:#262d34}}
+:root[data-theme=dark]{--bg:#15191d;--card:#1f252b;--tx:#e6e9ec;--l:#34404a;--in:#262d34}
+html{scroll-padding-top:env(safe-area-inset-top,0)}
+body{font-family:'Tajawal',sans-serif,Arial;background:var(--bg);color:var(--tx);margin:0;padding:20px;padding-top:calc(20px + env(safe-area-inset-top,0));padding-bottom:calc(20px + env(safe-area-inset-bottom,0));line-height:1.6}
+.container{max-width:1000px;margin:0 auto;background:var(--card);border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,.1);overflow:hidden}
+.header{background:var(--p);color:#fff;padding:30px 20px;text-align:center;border-bottom:5px solid var(--s)}
+.header h1{margin:0 0 10px;font-size:28px}.header h2{margin:0;font-size:20px;font-weight:500;color:#bdc3c7}
+.header p{margin:10px 0 0}
+.name-box{padding:20px 30px;background:var(--l);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.name-box input{flex:1;min-width:200px;max-width:50%}
+.tabs{display:flex;border-bottom:2px solid var(--l);flex-wrap:wrap}
+.tab-btn{flex:1;min-width:120px;padding:15px;background:none;border:none;border-bottom:4px solid transparent;font:700 16px 'Tajawal',sans-serif;color:#7f8c8d;cursor:pointer}
+.tab-btn:hover{color:var(--s)}.tab-btn.active{color:var(--s);border-bottom-color:var(--s)}
+.tab-content{display:none;padding:30px}.tab-content.active{display:block}
+.qb{background:var(--card);border:1px solid var(--l);border-radius:10px;padding:20px;margin-bottom:25px}
+.qb h3{color:var(--p);margin:0 0 12px;display:flex;gap:10px;align-items:flex-start;font-size:18px}
+:root[data-theme=dark] .qb h3,:root:not([data-theme=light]) .qb h3{color:inherit}
+.qn{flex:none;display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--s);color:#fff;align-items:center;justify-content:center;font-size:15px}
+input[type=text],textarea,select{width:100%;padding:12px;border:2px solid var(--l);border-radius:8px;font:16px 'Tajawal',sans-serif;box-sizing:border-box;background:var(--in);color:var(--tx)}
+input:focus,textarea:focus,select:focus{border-color:var(--s);outline:none}
+textarea{resize:vertical;min-height:100px}textarea.s{min-height:60px;margin-bottom:10px}
+label{display:block;margin:6px 0 4px;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:var(--l);padding:15px;border-radius:10px;text-align:center}
+.card input{margin-top:10px}
+.card img{width:100%;height:230px;object-fit:cover;object-position:center 20%;border-radius:8px;display:block}
+.stim{display:block;max-width:340px;width:100%;margin:0 auto 15px;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.ph{height:180px;background:#ddd;border:2px dashed #bdc3c7;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7f8c8d}
+table{width:100%;border-collapse:collapse;margin:15px 0}
+th,td{border:1px solid #ddd;padding:10px;text-align:right}th{background:var(--p);color:#fff}
+.fr{direction:ltr;text-align:left}
+.tw{overflow-x:auto}
+.reading{background:#fff8e1;color:#333;padding:25px;border-right:5px solid #f1c40f;border-radius:8px;font-size:18px;line-height:1.9;margin-bottom:25px}
+.reading .fl{float:left;width:240px;max-width:40%;margin:0 20px 10px 0}
+@media (max-width:600px){.reading .fl{float:none;max-width:100%;margin:0 auto 15px}}
+.reading::after{content:"";display:block;clear:both}
+.bios{background:#e8f4f8;color:#333;padding:20px;border-radius:8px;font-size:15px;margin-bottom:25px}.bios strong{color:#2471a3}
+.video{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;margin-bottom:10px}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.sel{display:flex;gap:10px;align-items:center;margin-bottom:10px}.sel label{width:170px;margin:0}
+.radio{display:block;margin-bottom:10px;cursor:pointer;font-size:18px}.radio input{width:auto}
+.btn-print{display:block;width:100%;background:var(--ok);color:#fff;border:none;padding:15px;font:700 18px 'Tajawal',sans-serif;cursor:pointer}
+@media print{body{background:#fff;padding:0}.container{box-shadow:none;max-width:100%}.tabs,.btn-print{display:none}
+.tab-content{display:block!important;padding:10px 0;page-break-after:always}.video,.vlink{display:none}.qb{break-inside:avoid;border:1px solid #000}}
+.sel select{flex:1}label input[type=radio]{width:auto;margin-left:8px}
+.header{background:#17463d;border-bottom-color:#e67e22}
+.qn{background:#1d6e5f}
+.tab-btn:hover,.tab-btn.active{color:#1d6e5f;border-bottom-color:#1d6e5f}
+.consigne{background:#eaf5f2;color:#17463d;border-radius:8px;padding:10px 14px;margin:0 0 15px;font-size:16px}
+.tip{background:#fdf2e9;color:#5a3a1a;border-radius:8px;padding:8px 12px;margin:0 0 10px;font-size:15px}
+.tip a{color:#a04000;font-weight:700}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills label{margin:0;background:var(--l);border-radius:20px;padding:7px 15px;cursor:pointer;font-weight:500}
+.pills label:has(input:checked){background:#1d6e5f;color:#fff}
+.pills input{display:none}
+.reading p{margin:0 0 14px}
+.reading h3{margin:0 0 14px;text-align:center;font-size:22px;color:#5a4400}
+.src{font-size:15px;color:#7a6a3a;border-top:1px dashed #e0c870;padding-top:8px;margin-top:10px}
+.carte{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:-8px 0 25px}
+.carte span{background:var(--l);border-radius:10px;padding:6px 12px;font-size:15px}
+.carte b{color:#1d6e5f}
+.tf td:nth-child(2),.tf td:nth-child(3),.tf th:nth-child(2),.tf th:nth-child(3){width:60px;text-align:center}
+.ext{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.ext div{background:var(--l);border-radius:10px;padding:10px}
+.ext b{display:block;margin-bottom:6px}
+.sujets{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:10px 0 18px}
+.sujet{display:block;margin:0;cursor:pointer;border:2px solid var(--l);border-radius:12px;padding:14px;background:var(--card);transition:.15s}
+.sujet:hover{border-color:#1d6e5f}
+.sujet:has(input:checked){border-color:#e67e22;background:#fff6ee;color:#333}
+.sujet input{display:none}
+.sujet .ty{display:inline-block;background:#1d6e5f;color:#fff;border-radius:6px;padding:2px 10px;font-weight:700;margin-bottom:8px}
+.sujet p{margin:6px 0 0;font-weight:400;line-height:1.7}
+.cpt{font-size:14px;color:#7f8c8d;text-align:left;margin-top:4px}
+
+.header{background:#4d3710;border-bottom-color:#c98a1f}
+.qn{background:#a8741c}.tab-btn:hover,.tab-btn.active{color:#a8741c;border-bottom-color:#a8741c}
+.pills label:has(input:checked){background:#a8741c}
+.modele{background:#fff8e1;color:#333;border-right:5px solid #f1c40f;border-radius:8px;padding:18px 22px;font-size:18px;line-height:1.95;margin-bottom:14px}
+.modele b.t{display:block;color:#b3261e;font-size:19px;margin-bottom:4px}
+.modele ul{margin:0;padding-inline-start:22px}.modele li{margin-bottom:8px}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:10px;direction:ltr;margin:0 0 12px}
+.photos figure{margin:0;direction:rtl;text-align:center;font-size:15px}.photos img{width:100%;border-radius:8px;display:block}
+.car{display:block;width:100%;max-width:640px;margin:0 auto 8px;border-radius:10px;background:#fff}
+.nuage{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 26px;padding:24px 10px;background:#fff;border-radius:12px;font-weight:700;line-height:1.35}
+.frb{direction:ltr;text-align:left;font-family:'Noto Serif',Georgia,serif}.frb li{margin-bottom:7px}.frb h3{direction:ltr}
+.check label{display:flex;gap:10px;align-items:flex-start;margin:0 0 9px;font-weight:400}.check input{margin-top:6px;flex:none;width:17px;height:17px}
+.conj th,.conj td{text-align:center}.conj .grp td{background:var(--l);font-weight:700}.conj .pr{font-weight:700}
+.deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.mots{display:flex;flex-wrap:wrap;gap:8px}.mots span{background:var(--l);border-radius:20px;padding:6px 14px}
+.lx{display:grid;grid-template-columns:minmax(150px,240px) 1fr;gap:10px;align-items:center;margin-bottom:9px}.lx span{direction:ltr;text-align:left;font-family:'Noto Serif',Georgia,serif}
+.trou input{display:inline-block;width:190px;padding:6px 10px;margin:0 4px}.trou p{margin:0 0 12px;line-height:2.2}
+.pf{border-radius:10px;padding:12px 16px;background:var(--l);margin-bottom:10px}
+@media (max-width:560px){.photos{gap:6px}.tab-content{padding:18px 14px}.lx{grid-template-columns:1fr;gap:3px}}
+@media print{.photos,.modele,.car{break-inside:avoid}.tab-content{page-break-after:auto!important}}
+</style></head><body><div class="container"><div class="header"><h1>🏫 المدرسة الدّوليّة بقرطاج</h1><h2>المحور الأوّل : الفضاء الخاصّ والفضاء العامّ</h2><p>المتتالية الأولى : العمل عن بُعد، هل هو طريق للتّحرّر ؟ · فهم المسموع</p></div><div class="name-box"><strong>👤 اسم التلميذ(ة):</strong><input type="text" aria-label="الاسم" placeholder="اكتب اسمك ولقبك هنا..."></div><div class="tabs" role="tablist"><button type="button" class="tab-btn active" role="tab" onclick="openTab(event,'t1')">🗂️ المعجم</button><button type="button" class="tab-btn" role="tab" onclick="openTab(event,'t2')">🎧 الفهم</button><button type="button" class="tab-btn" role="tab" onclick="openTab(event,'t3')">✍️ أبدي رأيي</button></div>
+<div id="t1" class="tab-content active">
+<div class="qb"><h3>📺 ما الأفضل للعمل، المنزل أم المكتب ؟ (قناة العربيّة)</h3><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/asFg1_xqRKk" title="ما الأفضل للعمل، المنزل أم المكتب ؟ (قناة العربيّة)" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<p class="vlink"><a href="https://www.youtube.com/watch?v=asFg1_xqRKk" target="_blank" rel="noopener">▶ إن لم يظهر الفيديو، افتحه على يوتيوب</a></p></div><div class="qb"><h3>أستخرج من المقطع المرادف العربيّ للعبارات التّالية :</h3><div class="lx"><span lang="fr">Rêve</span><input type="text" aria-label="Rêve"></div><div class="lx"><span lang="fr">Cauchemar</span><input type="text" aria-label="Cauchemar"></div><div class="lx"><span lang="fr">Avantages</span><input type="text" aria-label="Avantages"></div><div class="lx"><span lang="fr">Inconvénients</span><input type="text" aria-label="Inconvénients"></div><div class="lx"><span lang="fr">Objectifs personnels</span><input type="text" aria-label="Objectifs personnels"></div><div class="lx"><span lang="fr">Embouteillages</span><input type="text" aria-label="Embouteillages"></div><div class="lx"><span lang="fr">Objectifs professionnels</span><input type="text" aria-label="Objectifs professionnels"></div><div class="lx"><span lang="fr">Communication</span><input type="text" aria-label="Communication"></div></div>
+</div>
+<div id="t2" class="tab-content">
+<div class="qb"><h3><span class="qn">1</span>أقدّم الوثيقة :</h3><textarea aria-label="الجواب"></textarea></div><div class="qb"><h3><span class="qn">2</span>ما هو سبب بداية تجربة العمل عن بعد حسب المقطع ؟</h3><textarea aria-label="الجواب"></textarea></div><div class="qb"><h3><span class="qn">3</span>أستخرج من المقطع مزايا العمل عن بعد وعيوبه :</h3><div class="deux"><div><label>المزايا</label><input type="text" aria-label="المزايا 1" style="margin-bottom:8px"><input type="text" aria-label="المزايا 2" style="margin-bottom:8px"><input type="text" aria-label="المزايا 3" style="margin-bottom:8px"><input type="text" aria-label="المزايا 4" style="margin-bottom:8px"><input type="text" aria-label="المزايا 5" style="margin-bottom:8px"><input type="text" aria-label="المزايا 6" style="margin-bottom:8px"></div><div><label>العيوب</label><input type="text" aria-label="العيوب 1" style="margin-bottom:8px"><input type="text" aria-label="العيوب 2" style="margin-bottom:8px"><input type="text" aria-label="العيوب 3" style="margin-bottom:8px"><input type="text" aria-label="العيوب 4" style="margin-bottom:8px"><input type="text" aria-label="العيوب 5" style="margin-bottom:8px"><input type="text" aria-label="العيوب 6" style="margin-bottom:8px"></div></div></div>
+</div>
+<div id="t3" class="tab-content">
+<div class="qb"><h3><span class="qn">4</span>أجيب عن السّؤال التّالي، مدعّمًا موقفي بمجموعة من الحجج :</h3><p class="consigne"><b>هل تفضّل العمل من المنزل أو من المكتب ؟</b></p><textarea aria-label="النّصّ" style="min-height:260px" placeholder="أفضّل العمل من ..."></textarea></div>
+</div>
+<button type="button" class="btn-print" onclick="window.print()">🖨️ حفظ الإجابات كملفّ PDF / طباعة</button></div><script>function openTab(e,id){document.querySelectorAll('.tab-content').forEach(function(t){t.classList.remove('active')});document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active')});document.getElementById(id).classList.add('active');e.currentTarget.classList.add('active');}
+function fit(t){t.style.height='auto';t.style.height=t.scrollHeight+'px'}
+document.querySelectorAll('textarea').forEach(function(t){t.addEventListener('input',function(){fit(t)})});
+window.addEventListener('beforeprint',function(){document.querySelectorAll('textarea').forEach(fit)});</script><script src="progression.js"></script><script src="nav.js"></script>
+</body></html>

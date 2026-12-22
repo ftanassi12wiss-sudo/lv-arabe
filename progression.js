@@ -12,12 +12,21 @@
    ===================================================================== */
 window.NIVEAUX = [
  { id:"3e", ar:"القسم الثّالث", fr:"Troisième", couleur:"var(--bleu)",
+   outils:{ ar:"أدوات لغويّة", fr:"Outils de langue", res:[
+     { type:"fiche", ar:"الضّمائر والأزمنة: تصريف الفعل", href:"3e-fiche-conjugaison.html",
+          acts:["الضّمائر","الماضي","الحاضر","المستقبل"] } ]},
    axes:[
     { ar:"المدرسة والمجتمع", fr:"École et société", seqs:[
       { ar:"المدرسة الكلاسيكيّة (العتيقة)", fr:"L'école classique dans le monde arabe", res:[
+        { type:"fiche", ar:"سحابة الكلمات: المدرسة", href:"3e-nuage-mots-ecole.html",
+          acts:["المعجم"] },
         { type:"fiche", ar:"ورقة العمل: المدرسة الكلاسيكيّة، طه حسين", href:"3e-fiche-ecole-classique.html",
           acts:["نشاط تمهيديّ","فهم المسموع","فهم المكتوب","الإنتاج الكتابيّ"] },
-        { type:"jeu", ar:"لعبة المعجم: المحارب، المدرسة العتيقة", href:"3e-jeu-guerrier.html", acts:["المعجم"] } ]},
+        { type:"jeu", ar:"لعبة المعجم: المحارب، المدرسة العتيقة", href:"3e-jeu-guerrier.html", acts:["المعجم"] },
+        { type:"fiche", ar:"إصلاح الإنتاج الكتابيّ: مدرسة طه حسين", href:"3e-production-ecrite-taha-hussein.html",
+          acts:["الإنتاج الكتابيّ","إصلاح"] },
+        { type:"fiche", ar:"المهمّة النّهائيّة: مدرسة الأمس ومدرسة اليوم", href:"3e-tache-finale-ecole.html",
+          acts:["الإنتاج الشّفويّ","مهمّة نهائيّة"] } ]},
       { ar:"المدرسة الحديثة", fr:"L'école moderne", res:[
         { type:"fiche", ar:"ورقة العمل: المدرسة الحديثة، مدرستي", href:"3e-fiche-ecole-moderne.html",
           acts:["فهم المسموع","فهم المكتوب","الإنتاج الكتابيّ"] },
@@ -50,8 +59,14 @@ window.NIVEAUX = [
    axes:[
     { ar:"هويّات وتبادلات", fr:"Identités et échanges", seqs:[
       { ar:"الإمارات العربيّة المتّحدة وتحدّيات التّعدّد الثّقافيّ", fr:"Les Émirats arabes unis et les défis du multiculturalisme", res:[
+        { type:"fiche", ar:"ورقة العمل: الإمارات حاضنة لثقافات العالم", href:"premiere-fiche-emirats-ecoute.html",
+          acts:["فهم المسموع"] },
         { type:"fiche", ar:"ورقة العمل: التّنوّع الثّقافيّ في الإمارات، قوّة اندماج وتعايش", href:"premiere-fiche-emirats.html",
-          acts:["فهم المكتوب","المعجم"] } ]},
+          acts:["فهم المكتوب","المعجم"] },
+        { type:"fiche", ar:"الإنتاج الشّفويّ: قراءة صور عن التّنوّع الثّقافيّ في الإمارات", href:"premiere-production-orale-emirats.html",
+          acts:["الإنتاج الشّفويّ","قراءة صورة"] },
+        { type:"fiche", ar:"الإنتاج الكتابيّ: أهمّيّة التّنوّع الثّقافيّ", href:"premiere-production-ecrite-diversite.html",
+          acts:["الإنتاج الكتابيّ"] } ]},
       { ar:"المدن العربيّة ذات الهويّات المتعدّدة", fr:"Les villes arabes aux identités multiples", res:[
         { type:"fiche", ar:"ورقة العمل: الدار البيضاء، مدينة تجمع العالم", href:"villes-arabes-fiche.html",
           acts:["فهم المسموع","فهم المكتوب"] },
@@ -81,6 +96,16 @@ window.NIVEAUX = [
    axes:[
     { ar:"الفضاء العامّ والفضاء الخاصّ", fr:"Espace privé et espace public", seqs:[
       { ar:"العمل عن بُعد في العالم العربيّ: طريق إلى التّحرّر؟", fr:"Le travail à distance dans le monde arabe : une voie d'émancipation ?", res:[
+        { type:"fiche", ar:"ورقة العمل: العمل عن بُعد في تونس", href:"terminale-fiche-teletravail-tunisie.html",
+          acts:["فهم المكتوب","المعجم"] },
+        { type:"fiche", ar:"ورقة العمل: ما الأفضل للعمل، المنزل أم المكتب؟", href:"terminale-fiche-bureau-domicile.html",
+          acts:["فهم المسموع","المعجم","الإنتاج الكتابيّ"] },
+        { type:"fiche", ar:"ورقة العمل: كاريكاتير «العمل عن بُعد»", href:"terminale-fiche-caricature-teletravail.html",
+          acts:["قراءة صورة","المعجم","الإنتاج الكتابيّ"] },
+        { type:"fiche", ar:"إصلاح الإنتاج الكتابيّ: العمل عن بُعد", href:"terminale-production-ecrite-teletravail.html",
+          acts:["الإنتاج الكتابيّ","إصلاح"] },
+        { type:"fiche", ar:"المهمّة النّهائيّة: من بيتي إلى العالم", href:"terminale-tache-finale-teletravail.html",
+          acts:["الإنتاج الشّفويّ","مهمّة نهائيّة"] },
         { type:"fiche", ar:"العمل عن بُعد والعمل الهجين: تصنيف الأفكار وتقرير نموذجيّ", href:"terminale-fiche-teletravail.html",
           acts:["تصنيف الأفكار","التّقرير"] } ]},
       { ar:"مشاهير في عالمَي السّياسة والفنّ: بين الحياة الخاصّة والحياة العامّة", fr:"Célébrités politiques et artistiques entre vie privée et vie publique", res:[
