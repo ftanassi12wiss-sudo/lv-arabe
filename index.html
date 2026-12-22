@@ -119,6 +119,56 @@ header.top a:hover{border-color:currentColor}
 .legende .ok::before{background:var(--encre)}
 .legende .fait::before{background:var(--trait);border-color:var(--trait)}
 
+/* Outil de calligraphie (calligraphie.js) */
+.liens-top{display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:flex-end}
+.calli{padding:48px 0 8px;border-top:1px solid var(--trait);margin-top:40px;scroll-margin-top:10px}
+.calli h2{font-family:var(--kufi);font-size:1.9rem;margin:0 0 6px;font-weight:700}
+#calligraphie-outil{--c:var(--bleu);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px 32px;align-items:start}
+.calli button{font-family:var(--ar);cursor:pointer}
+.cl-saisie label{display:block;font-weight:700;margin-bottom:8px}
+.cl-saisie label span{display:block;text-align:right;font-weight:400;font-size:.88rem;color:var(--gris)}
+.cl-ligne{display:flex;flex-wrap:wrap;gap:10px}
+#cl-texte{flex:1 1 200px;min-width:0;font:600 1.5rem/1.6 var(--ar);padding:6px 16px;color:var(--encre);background:var(--papier);border:2px solid var(--gris);border-radius:8px}
+#cl-texte::placeholder{color:var(--gris);font-weight:400;opacity:1}
+.cl-b{padding:8px 18px;border-radius:8px;border:2px solid var(--gris);background:none;color:var(--encre);font-size:1rem;font-weight:700}
+.cl-b span{font-weight:400;font-size:.85rem;margin-inline-start:4px}
+.cl-b:hover{border-color:var(--encre)}
+.cl-b.plein{background:var(--bleu);border-color:var(--bleu);color:#fff}
+.cl-b.plein:hover{filter:brightness(1.12)}
+.cl-b:disabled{opacity:.5;cursor:not-allowed}
+#cl-msg{margin:8px 0 0;font-size:.95rem}#cl-msg:empty{display:none}
+#cl-msg span{display:block;text-align:right;color:var(--gris);font-size:.88rem}
+.cl-clavier{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px;margin-top:12px}
+.cl-clavier[hidden]{display:none}
+.cl-clavier button{min-height:44px;padding:0;font-size:1.25rem;line-height:1.5;color:var(--encre);background:var(--papier);border:1px solid var(--trait);border-radius:6px}
+.cl-clavier button:hover{border-color:var(--encre)}
+.cl-clavier .large{grid-column:span 2;font-size:1rem}
+.cl-ex{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;margin-top:14px;color:var(--gris)}
+.cl-ex button{border:0;border-bottom:1px solid var(--gris);background:none;color:var(--encre);font-size:1rem;padding:4px 2px}
+.cl-tableau{border-radius:8px;overflow:hidden;box-shadow:0 0 0 1px var(--trait)}
+.cl-tableau.damier{background:repeating-conic-gradient(#e3e6ea 0 25%,#fff 0 50%) 0 0/24px 24px}
+.cl-tableau canvas{display:block;width:100%;height:auto}
+.cl-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;margin-top:14px}
+.cl-couleurs{display:flex;flex-wrap:wrap;gap:8px}
+.cl-couleurs button{width:44px;height:44px;padding:0;border-radius:8px;border:1px solid var(--gris);background:var(--f);color:var(--e);font:700 1.3rem/1 var(--ar)}
+.cl-couleurs .vide{background:repeating-conic-gradient(#d3d8de 0 25%,#fff 0 50%) 0 0/14px 14px}
+.cl-couleurs [aria-pressed=true]{box-shadow:0 0 0 2px var(--chaux),0 0 0 5px #d9961a}
+.cl-choix{grid-column:1/-1}
+.cl-familles{display:flex;flex-wrap:wrap;gap:8px}
+.cl-familles .onglet[aria-pressed=true]{background:var(--c);color:#fff}
+.cl-familles .onglet[aria-pressed=true] span{color:#ffffffd0}
+.cl-note{margin:14px 0 16px}.cl-note span{display:block;text-align:right;color:var(--gris);font-size:.9rem}
+.cl-styles{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.cl-styles button{padding:10px 10px 12px;background:var(--papier);color:var(--encre);border:1px solid var(--trait);border-radius:8px;text-align:center}
+.cl-styles button:hover{border-color:var(--gris)}
+.cl-styles [aria-pressed=true]{border-color:#d9961a;box-shadow:0 0 0 2px #d9961a}
+.cl-styles canvas{display:block;width:100%;height:auto}
+.cl-styles b{display:block;font-size:1rem;line-height:1.6}
+.calli .pg-intro [lang=fr]{text-align:right}
+.cl-styles button small[lang=fr]{text-align:center}
+.cl-styles small{display:block;font-size:.8rem;color:var(--gris)}
+@media (max-width:760px){#calligraphie-outil{grid-template-columns:minmax(0,1fr)}.cl-styles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 /* Pour les visiteurs */
 .visite{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;padding:56px 0 40px;border-top:1px solid var(--trait);margin-top:40px}
 .visite h2{font-family:var(--kufi);font-size:1.7rem;margin:0 0 10px;font-weight:700}
@@ -203,7 +253,7 @@ dialog[open]{animation:ouvre .28s cubic-bezier(.2,.7,.3,1)}
 <div class="w">
   <header class="top">
     <span><b>المدرسة الدّوليّة بقرطاج</b> <span lang="fr">École internationale de Carthage</span></span>
-    <a href="#visite">كيف أستعمل الموقع؟</a>
+    <span class="liens-top"><a href="#calligraphie">اسمك بالخطّ العربيّ</a> <a href="#visite">كيف أستعمل الموقع؟</a></span>
   </header>
 
   <section class="hero">
@@ -219,6 +269,12 @@ dialog[open]{animation:ouvre .28s cubic-bezier(.2,.7,.3,1)}
     <p class="pg-intro">محاور كلّ قسم بترتيب السنة. يُضاف محتوى كلّ محور كلّما تقدّمنا فيه. <span lang="fr">Progression annuelle : les axes de chaque niveau, dans l'ordre de l'année.</span></p>
     <div class="onglets" role="tablist" id="onglets"></div>
     <div class="fragments" id="fragments" role="tabpanel"></div>
+  </section>
+
+  <section class="calli" id="calligraphie" aria-labelledby="cl-titre">
+    <h2 id="cl-titre">اسمك بالخطّ العربيّ</h2>
+    <p class="pg-intro">اكتب اسمك أو جملة قصيرة، واختر الخطّ واللّون، ثمّ حمّل الصّورة. <span lang="fr">Écris ton prénom ou une petite phrase, choisis un style de calligraphie et une couleur, puis télécharge l'image.</span></p>
+    <div id="calligraphie-outil"></div>
   </section>
 
   <section class="visite" id="visite">
@@ -378,5 +434,6 @@ const h=decodeURIComponent(location.hash.slice(1)), m=h.match(/^(.+)-axe-(\d+)$/
 montrerNiveau(m?m[1]:mo?mo[1]:(NIVEAUX.some(x=>x.id===h)?h:NIVEAUX[0].id));
 if(m) ouvrir(m[1],null,+m[2]-1); else if(mo) ouvrir(mo[1],null,"outils"); else if(h) ouvrir(h);
 </script>
+<script src="calligraphie.js"></script>
 </body>
 </html>
