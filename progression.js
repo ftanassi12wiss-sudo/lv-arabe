@@ -87,7 +87,7 @@ window.NIVEAUX = [
         { type:"fiche", ar:"ورقة العمل: الفضاء العامّ والفضاء الخاصّ", href:"terminale-fiche-espace-public-prive.html",
           acts:["التّعبير الشّفويّ","فهم المسموع","فهم المكتوب","الإنتاج الكتابيّ"] },
         { type:"jeu", ar:"لعبة المعجم: المحارب، الفضاء العامّ والخاصّ", href:"terminale-jeu-guerrier.html", acts:["المعجم"] } ]} ]},
-    { ar:"الإقليم والذّاكرة", fr:"Territoire et mémoire", seqs:[
+    { ar:"الفضاء والذّاكرة", fr:"Territoire et mémoire", seqs:[
       { ar:"تراث دُمّر ثمّ أُعيد بناؤه: هل نعيد بناءه كما كان؟", fr:"Patrimoine détruit et reconstruit", res:[
         { type:"fiche", ar:"ورقة العمل: جامع النوري في الموصل، التّراث المدمّر وإعادة بنائه", href:"terminale-fiche-jamaa-nouri.html",
           acts:["فهم المسموع","فهم المكتوب","التّواصل الشّفويّ","الإنتاج الكتابيّ"] } ]},
