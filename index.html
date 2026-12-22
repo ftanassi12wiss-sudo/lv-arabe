@@ -43,6 +43,10 @@ header.top b{color:var(--encre);font-weight:700}
 header.top a{text-decoration:none;border-bottom:1px solid var(--trait)}
 header.top a:hover{border-color:currentColor}
 
+.ecole{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+.ecole img{box-sizing:content-box;width:224px;height:auto;background:#fff;padding:8px 12px;border-radius:8px}
+@media (max-width:760px){.ecole img{width:150px;padding:6px 8px}.ecole>span>[lang=fr]{display:none}}
+
 /* En-tête */
 .hero{padding:40px 0 8px}
 .hero h1{font-family:var(--kufi);font-weight:700;font-size:clamp(3rem,8vw,5.6rem);line-height:1.15;margin:0;letter-spacing:0}
@@ -252,7 +256,7 @@ dialog[open]{animation:ouvre .28s cubic-bezier(.2,.7,.3,1)}
 <div class="frise" aria-hidden="true"></div>
 <div class="w">
   <header class="top">
-    <span><b>المدرسة الدّوليّة بقرطاج</b> <span lang="fr">École internationale de Carthage</span></span>
+    <span class="ecole"><img src="logo-isc-aefe.png" width="359" height="90" alt="ISC, établissement partenaire de l'AEFE"><span><b>المدرسة الدّوليّة بقرطاج</b> <span lang="fr">École internationale de Carthage</span></span></span>
     <span class="liens-top"><a href="#calligraphie">اسمك بالخطّ العربيّ</a> <a href="#visite">كيف أستعمل الموقع؟</a></span>
   </header>
 

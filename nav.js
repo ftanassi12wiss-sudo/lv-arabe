@@ -80,8 +80,40 @@
 
   // Espace en bas de page pour que la barre ne cache pas la fin du contenu
   var cale = document.createElement("div");
+  cale.className = "lv-cale";
   cale.setAttribute("aria-hidden", "true");
   cale.style.cssText = "height:76px";
   document.body.appendChild(cale);
   document.body.appendChild(hote);
+})();
+
+/* Logo en haut de chaque fiche et signature en bas des PDF (bouton « حفظ PDF »).
+   Pour changer la signature : modifier la ligne SIGNATURE. */
+(function () {
+  var SIGNATURE = "M. Fatnassi, enseignant de la langue arabe 2D";
+  var LOGO = "logo-isc-aefe.png";
+  if (!document.querySelector(".btn-print")) return; // les jeux n'ont pas de PDF
+  var page = document.querySelector(".container,.wrap");
+  if (!page) return;
+
+  var css = document.createElement("style");
+  css.textContent =
+    ".lv-logo{box-sizing:border-box;max-width:" + getComputedStyle(page).maxWidth + ";margin:0 auto 14px;padding:10px 18px;background:#fff;border-radius:12px;text-align:center}" +
+    ".lv-logo img{display:inline-block;width:260px;max-width:100%;height:auto;vertical-align:middle}" +
+    ".lv-signature{display:none}" +
+    "@media print{#nav-lv-arabe,.lv-cale{display:none!important}html,body{padding:0!important;margin:0!important;min-height:0!important}.lv-logo{padding:0;margin-bottom:12px}" +
+    ".container,.wrap{margin-bottom:0!important;padding-bottom:0!important}.container>.tab-content:last-of-type{padding-bottom:0!important}.container>.tab-content:last-of-type>:last-child{margin-bottom:0!important}" +
+    ".lv-signature{display:block;direction:ltr;text-align:left;margin:10px 0 0;padding:0 4px;color:#000;font:600 14px/1.5 'Noto Serif',Georgia,serif;break-inside:avoid;break-before:avoid}" +
+    // le dernier onglet ne doit pas renvoyer la signature seule sur une page vide
+    ".container>.tab-content:last-of-type{page-break-after:auto!important;break-after:auto!important}}";
+  document.head.appendChild(css);
+
+  var logo = document.createElement("div");
+  logo.className = "lv-logo";
+  logo.innerHTML = '<img src="' + LOGO + '" width="359" height="90" alt="ISC, établissement partenaire de l\'AEFE">';
+  page.parentNode.insertBefore(logo, page);
+
+  var sign = document.createElement("p");
+  sign.className = "lv-signature"; sign.lang = "fr"; sign.textContent = SIGNATURE;
+  page.parentNode.insertBefore(sign, page.nextSibling);
 })();
