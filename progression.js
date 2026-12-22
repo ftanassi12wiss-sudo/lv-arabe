@@ -75,15 +75,22 @@ window.NIVEAUX = [
       { ar:"جامعة القرويّين ودور فاطمة الفهريّة", fr:"L'Université Al Quaraouiyine et le rôle de Fatima al-Fihriya", res:[] } ]}
    ]},
  { id:"terminale", ar:"القسم النّهائيّ", fr:"Terminale", couleur:"var(--ocre)",
+   outils:{ ar:"أدوات منهجيّة", fr:"Méthodologie", res:[
+     { type:"methodo", ar:"منهجيّة التّقرير (Compte rendu) وجدول أدوات الرّبط", href:"terminale-methodologie-compte-rendu.html",
+       acts:["التّقديم","الجوهر","الخلاصة","أدوات الرّبط"] } ]},
    axes:[
     { ar:"الفضاء العامّ والفضاء الخاصّ", fr:"Espace privé et espace public", seqs:[
-      { ar:"العمل عن بُعد في العالم العربيّ: طريق إلى التّحرّر؟", fr:"Le travail à distance dans le monde arabe : une voie d'émancipation ?", res:[] },
+      { ar:"العمل عن بُعد في العالم العربيّ: طريق إلى التّحرّر؟", fr:"Le travail à distance dans le monde arabe : une voie d'émancipation ?", res:[
+        { type:"fiche", ar:"العمل عن بُعد والعمل الهجين: تصنيف الأفكار وتقرير نموذجيّ", href:"terminale-fiche-teletravail.html",
+          acts:["تصنيف الأفكار","التّقرير"] } ]},
       { ar:"مشاهير في عالمَي السّياسة والفنّ: بين الحياة الخاصّة والحياة العامّة", fr:"Célébrités politiques et artistiques entre vie privée et vie publique", res:[
         { type:"fiche", ar:"ورقة العمل: الفضاء العامّ والفضاء الخاصّ", href:"terminale-fiche-espace-public-prive.html",
           acts:["التّعبير الشّفويّ","فهم المسموع","فهم المكتوب","الإنتاج الكتابيّ"] },
         { type:"jeu", ar:"لعبة المعجم: المحارب، الفضاء العامّ والخاصّ", href:"terminale-jeu-guerrier.html", acts:["المعجم"] } ]} ]},
     { ar:"الإقليم والذّاكرة", fr:"Territoire et mémoire", seqs:[
-      { ar:"تراث دُمّر ثمّ أُعيد بناؤه: هل نعيد بناءه كما كان؟", fr:"Patrimoine détruit et reconstruit", res:[] },
+      { ar:"تراث دُمّر ثمّ أُعيد بناؤه: هل نعيد بناءه كما كان؟", fr:"Patrimoine détruit et reconstruit", res:[
+        { type:"fiche", ar:"ورقة العمل: جامع النوري في الموصل، التّراث المدمّر وإعادة بنائه", href:"terminale-fiche-jamaa-nouri.html",
+          acts:["فهم المسموع","فهم المكتوب","التّواصل الشّفويّ","الإنتاج الكتابيّ"] } ]},
       { ar:"ماذا بقي من الأندلس في الذّاكرة الجماعيّة والفنون؟", fr:"Que reste-t-il d'Al-Andalus dans la mémoire collective et les arts ?", res:[] } ]},
     { ar:"الخيال والواقع", fr:"Fictions et réalités", seqs:[
       { ar:"المسلسلات مرآةً للواقع الاجتماعيّ في العالم العربيّ", fr:"Les séries, reflets des réalités sociales du monde arabe", res:[] },

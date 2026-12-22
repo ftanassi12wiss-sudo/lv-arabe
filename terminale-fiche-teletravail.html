@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>العمل عن بُعد: تصنيف الأفكار وتقرير نموذجيّ - القسم النّهائيّ</title><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet"><style>
+:root{--v:#a8741c;--bg:#f7f5f1;--card:#fff;--tx:#23302c;--mut:#5f6f6a;--l:#e6ece9}
+@media (prefers-color-scheme:dark){:root{--bg:#121816;--card:#1b2421;--tx:#e4ece9;--mut:#9fb0aa;--l:#2b3733}}
+*{box-sizing:border-box}
+body{font-family:'Tajawal',sans-serif;background:var(--bg);color:var(--tx);margin:0;padding:20px;padding-top:calc(20px + env(safe-area-inset-top,0));line-height:1.75;font-size:17px}
+[lang=fr]{font-family:'Noto Serif',Georgia,serif;direction:ltr;text-align:left;font-size:.95em;line-height:1.6}
+.wrap{max-width:1050px;margin:0 auto}
+.hero{background:linear-gradient(125deg,#5a3c0a,#8a5d14 60%,#a8741c);color:#fff;border-radius:16px;padding:26px 28px;box-shadow:0 12px 30px -14px #5a3c0a99}
+.hero .k{display:inline-block;background:#ffffff26;border-radius:20px;padding:2px 12px;font-size:14px}
+.hero h1{margin:10px 0 4px;font-size:32px;line-height:1.3}
+.hero p{margin:0;opacity:.92}
+.hero p[lang=fr]{text-align:right;margin-top:4px}
+h2{display:flex;align-items:center;gap:10px;font-size:23px;margin:34px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--v)}
+h2 small{font-family:'Noto Serif',serif;font-weight:400;font-size:15px;color:var(--mut)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:760px){.trio{grid-template-columns:1fr}}
+.pt{background:var(--card);border-radius:14px;padding:16px;border-top:6px solid var(--c);box-shadow:0 4px 14px -10px #0004}
+.pt .ic{font-size:30px}
+.pt h3{margin:4px 0 6px;color:var(--c);font-size:20px}
+.pt h3 span{font-family:'Noto Serif',serif;font-size:15px;font-weight:600;margin-right:6px}
+.pt p{margin:0}
+.etape{display:grid;grid-template-columns:170px 1fr 1fr;background:var(--card);border-radius:14px;overflow:hidden;margin-bottom:14px;box-shadow:0 4px 14px -10px #0004;border:1px solid var(--l)}
+.etape .nom{background:var(--c);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;gap:4px}
+.etape .nom .n{font-size:30px;line-height:1}
+.etape .nom b{font-size:22px}
+.etape .nom span{font-family:'Noto Serif',serif;font-size:15px;opacity:.9;direction:ltr}
+.etape .col{padding:14px 18px}
+.etape .col+.col{border-inline-start:1px dashed var(--l)}
+.etape h4{margin:0 0 6px;font-size:16px;color:var(--c)}
+.etape ul{margin:0;padding-inline-start:20px}
+.etape li{margin-bottom:6px}
+.etape [lang=fr] ul{padding-left:20px;padding-right:0}
+.etape em{font-style:normal;background:var(--l);border-radius:4px;padding:0 5px}
+@media (max-width:760px){.etape{grid-template-columns:1fr}.etape .nom{flex-direction:row;gap:12px}.etape .col+.col{border-inline-start:0;border-top:1px dashed var(--l)}}
+.astuce{background:#fff8e1;color:#4a3b10;border-right:5px solid #e0a526;border-radius:10px;padding:12px 16px;margin:6px 0 0}
+.outils{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.outils input{flex:1;min-width:220px;padding:10px 14px;border:2px solid var(--l);border-radius:10px;font:16px 'Tajawal',sans-serif;background:var(--card);color:var(--tx)}
+.outils input:focus{outline:none;border-color:var(--v)}
+.cx{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.c{background:var(--card);border-radius:12px;border:1px solid var(--l);border-inline-start:6px solid var(--c);padding:12px 14px}
+.c .t{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.c .t b{font-size:18px;color:var(--c)}
+.c .t span{font-family:'Noto Serif',serif;font-size:14px;color:var(--mut);direction:ltr}
+.c .ar{font-size:18px;font-weight:700;margin:0 0 4px}
+.c .fr{margin:0;color:var(--mut)}
+.c.cache{display:none}
+.vide{display:none;color:var(--mut);text-align:center;padding:20px}
+.btn-print{display:block;width:100%;margin-top:26px;background:#2ecc71;color:#fff;border:none;padding:14px;border-radius:10px;font:700 18px 'Tajawal',sans-serif;cursor:pointer}
+@media print{body{background:#fff;padding:0;font-size:13px}.btn-print,.outils{display:none}.etape,.c,.pt{break-inside:avoid;box-shadow:none}.hero,.etape .nom{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.ids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.id{background:var(--card);border:1px solid var(--l);border-top:6px solid var(--c);border-radius:14px;padding:16px 20px}
+.id h3{margin:0 0 8px;font-size:18px}.id h4{margin:12px 0 4px;font-size:16px}
+.id ul{margin:0;padding-left:20px}.id li{margin-bottom:6px}
+.cr{background:var(--card);border:1px solid var(--l);border-radius:14px;padding:6px 26px}
+.cr section{padding:16px 0}.cr section+section{border-top:1px dashed var(--l)}
+.cr h3{margin:0 0 6px;font-size:16px;color:var(--c)}
+.cr h3 span{font-family:'Tajawal',sans-serif;direction:rtl;unicode-bidi:isolate}
+.cr p{margin:0 0 10px;line-height:1.8}
+.lien{display:inline-block;margin-top:14px;color:inherit;font-weight:700}
+@media (prefers-color-scheme:dark){.cr h3{filter:brightness(1.6)}}
+@media (max-width:760px){.ids{grid-template-columns:minmax(0,1fr)}.cr{padding:4px 16px}}
+@media print{.id{break-inside:avoid}.lien{display:none}}
+</style></head><body><div class="wrap">
+<div class="hero"><span class="k">القسم النّهائيّ · المحور الأوّل: الفضاء العامّ والفضاء الخاصّ</span><h1>العمل عن بُعد والعمل الهجين</h1><p>تصنيف الأفكار وتقرير نموذجيّ بالفرنسيّة</p><p lang="fr">Télétravail et travail hybride : classement des idées et compte rendu modèle</p></div>
+
+<h2>🗂️ تصنيف الأفكار <small lang="fr">Classification des idées</small></h2>
+<div class="ids" lang="fr">
+<div class="id" style="--c:#2f80c4"><h3>1. Concept du travail à distance et du travail hybride</h3><ul><li>Le travail à distance est un nouveau concept qui s'est répandu dans les sociétés arabes avec l'apparition de l'épidémie de coronavirus.</li><li>Le travail hybride combine le travail au bureau et le travail à l'extérieur.</li><li>Le système de travail hybride répartit les tâches entre les employés à l'intérieur de l'entreprise et d'autres à l'extérieur.</li></ul></div>
+<div class="id" style="--c:#8e44ad"><h3>2. Raisons de la propagation du travail à distance</h3><ul><li>La propagation de l'épidémie de coronavirus au cours des deux dernières années</li><li>La remise en question du système de travail à temps plein</li><li>La réduction des coûts pour les entreprises</li><li>La diminution de la pression du travail sur les employés</li></ul></div>
+<div class="id" style="--c:#1d6e5f"><h3>3. Avantages et inconvénients du travail à distance</h3><h4>a. Avantages</h4><ul><li>L'équilibre entre la vie personnelle et professionnelle</li><li>L'augmentation de la confiance entre l'institution et les employés</li><li>La facilitation de la communication entre les employés d'une même entreprise</li></ul><h4>b. Inconvénients</h4><ul><li>L'augmentation des taux de troubles psychologiques</li><li>Les inquiétudes liées au travail depuis la maison</li></ul></div>
+<div class="id" style="--c:#d35400"><h3>4. Rôle de la technologie et expériences des pays arabes</h3><h4>a. Rôle de la technologie</h4><ul><li>La technologie moderne a soutenu l'expérience du travail à distance.</li><li>La technologie a facilité la communication entre les employés.</li></ul><h4>b. Expériences arabes</h4><ul><li>L'Égypte, les Émirats et l'Arabie saoudite ont proposé des postes pour le travail à distance.</li><li>Certaines institutions arabes appliquent le travail mixte.</li><li>La question de l'orientation des sociétés arabes vers la culture du travail à distance</li></ul></div>
+</div>
+
+<h2>✍️ تقرير نموذجيّ <small lang="fr">Compte rendu : le travail à distance</small></h2>
+<div class="cr" lang="fr">
+<section style="--c:#2f80c4"><h3>Introduction · <span lang="ar">التّقديم</span></h3><p>Le document que nous étudions est un <b>reportage vidéo</b> intitulé « <bdi lang="ar" dir="rtl">العمل عن بعد ثقافة جديدة في المجتمعات العربية</bdi> ». Il est tiré d'une <b>chaîne d'information arabe</b> [AL-Qahera News]. Il traite du développement du travail à distance dans les sociétés arabes depuis l'épidémie de coronavirus. Ce sujet s'inscrit dans l'axe <b>« espace privé et espace public »</b>. Il nous amène à nous demander comment le télétravail change la frontière entre la maison et le lieu de travail.</p></section>
+<section style="--c:#8e44ad"><h3>Développement : idées principales · <span lang="ar">الأفكار الأساسيّة</span></h3><p>Tout d'abord, le reportage définit les deux notions principales. Le travail à distance est un concept nouveau dans les sociétés arabes. Le travail hybride, lui, combine le travail au bureau et le travail à l'extérieur : certains employés travaillent dans l'entreprise, d'autres en dehors. Ensuite, le document explique pourquoi ce mode de travail s'est répandu. La cause principale est l'épidémie de coronavirus. Elle a remis en question le travail à temps plein. De plus, le télétravail réduit les coûts pour les entreprises et diminue la pression sur les employés.</p>
+<p>Par ailleurs, le reportage présente les avantages et les inconvénients du télétravail. D'un côté, il permet un meilleur équilibre entre la vie personnelle et la vie professionnelle. Il renforce aussi la confiance entre les entreprises et leurs employés et facilite la communication entre collègues. De l'autre côté, il augmente les troubles psychologiques et provoque des inquiétudes liées au travail depuis la maison. Enfin, le document souligne le rôle de la technologie, qui a soutenu cette expérience et facilité la communication. Il cite aussi des exemples : l'Égypte, les Émirats et l'Arabie saoudite proposent des postes en télétravail, et certaines institutions appliquent le travail mixte.</p></section>
+<section style="--c:#8e44ad"><h3>Développement : sens implicite · <span lang="ar">المعاني الضّمنيّة</span></h3><p>Au-delà de ces informations, le reportage transmet plusieurs messages. Le message explicite est que le télétravail est une nouvelle manière de travailler, qui apporte des avantages mais aussi des risques. Le message implicite est que la maison, espace privé, devient un lieu de travail, espace professionnel, ce qui peut créer de la confusion et du stress. De plus, en se demandant si les sociétés arabes vont adopter cette culture, le reportage laisse entendre que cette évolution demande une adaptation, et pas seulement de la technologie.</p></section>
+<section style="--c:#d35400"><h3>Conclusion · <span lang="ar">الخلاصة</span></h3><p>Pour conclure, le but de ce document est <b>informatif et documentaire</b>. Il présente le phénomène, ses causes, ses effets et des exemples concrets, et il invite le spectateur à réfléchir. Le lien avec l'axe est clair : le télétravail <b>mélange la vie privée et la vie professionnelle</b>. Le domicile devient un bureau, et les limites entre repos et travail s'effacent. Cela explique les inquiétudes et les troubles psychologiques évoqués. Le défi est donc de profiter de la flexibilité du télétravail tout en protégeant l'espace privé.</p></section>
+</div>
+<a class="lien" href="terminale-methodologie-compte-rendu.html">🧭 منهجيّة التّقرير وأدوات الرّبط</a>
+
+<button type="button" class="btn-print" onclick="window.print()">🖨️ طباعة / حفظ كملفّ PDF</button>
+</div><script src="progression.js"></script><script src="nav.js"></script>
+</body></html>

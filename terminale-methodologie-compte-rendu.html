@@ -1,0 +1,107 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>منهجيّة التّقرير (Compte rendu) - القسم النّهائيّ</title><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet"><style>
+:root{--v:#a8741c;--bg:#f7f5f1;--card:#fff;--tx:#23302c;--mut:#5f6f6a;--l:#e6ece9}
+@media (prefers-color-scheme:dark){:root{--bg:#121816;--card:#1b2421;--tx:#e4ece9;--mut:#9fb0aa;--l:#2b3733}}
+*{box-sizing:border-box}
+body{font-family:'Tajawal',sans-serif;background:var(--bg);color:var(--tx);margin:0;padding:20px;padding-top:calc(20px + env(safe-area-inset-top,0));line-height:1.75;font-size:17px}
+[lang=fr]{font-family:'Noto Serif',Georgia,serif;direction:ltr;text-align:left;font-size:.95em;line-height:1.6}
+.wrap{max-width:1050px;margin:0 auto}
+.hero{background:linear-gradient(125deg,#5a3c0a,#8a5d14 60%,#a8741c);color:#fff;border-radius:16px;padding:26px 28px;box-shadow:0 12px 30px -14px #5a3c0a99}
+.hero .k{display:inline-block;background:#ffffff26;border-radius:20px;padding:2px 12px;font-size:14px}
+.hero h1{margin:10px 0 4px;font-size:32px;line-height:1.3}
+.hero p{margin:0;opacity:.92}
+.hero p[lang=fr]{text-align:right;margin-top:4px}
+h2{display:flex;align-items:center;gap:10px;font-size:23px;margin:34px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--v)}
+h2 small{font-family:'Noto Serif',serif;font-weight:400;font-size:15px;color:var(--mut)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:760px){.trio{grid-template-columns:1fr}}
+.pt{background:var(--card);border-radius:14px;padding:16px;border-top:6px solid var(--c);box-shadow:0 4px 14px -10px #0004}
+.pt .ic{font-size:30px}
+.pt h3{margin:4px 0 6px;color:var(--c);font-size:20px}
+.pt h3 span{font-family:'Noto Serif',serif;font-size:15px;font-weight:600;margin-right:6px}
+.pt p{margin:0}
+.etape{display:grid;grid-template-columns:170px 1fr 1fr;background:var(--card);border-radius:14px;overflow:hidden;margin-bottom:14px;box-shadow:0 4px 14px -10px #0004;border:1px solid var(--l)}
+.etape .nom{background:var(--c);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;gap:4px}
+.etape .nom .n{font-size:30px;line-height:1}
+.etape .nom b{font-size:22px}
+.etape .nom span{font-family:'Noto Serif',serif;font-size:15px;opacity:.9;direction:ltr}
+.etape .col{padding:14px 18px}
+.etape .col+.col{border-inline-start:1px dashed var(--l)}
+.etape h4{margin:0 0 6px;font-size:16px;color:var(--c)}
+.etape ul{margin:0;padding-inline-start:20px}
+.etape li{margin-bottom:6px}
+.etape [lang=fr] ul{padding-left:20px;padding-right:0}
+.etape em{font-style:normal;background:var(--l);border-radius:4px;padding:0 5px}
+@media (max-width:760px){.etape{grid-template-columns:1fr}.etape .nom{flex-direction:row;gap:12px}.etape .col+.col{border-inline-start:0;border-top:1px dashed var(--l)}}
+.astuce{background:#fff8e1;color:#4a3b10;border-right:5px solid #e0a526;border-radius:10px;padding:12px 16px;margin:6px 0 0}
+.outils{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.outils input{flex:1;min-width:220px;padding:10px 14px;border:2px solid var(--l);border-radius:10px;font:16px 'Tajawal',sans-serif;background:var(--card);color:var(--tx)}
+.outils input:focus{outline:none;border-color:var(--v)}
+.cx{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.c{background:var(--card);border-radius:12px;border:1px solid var(--l);border-inline-start:6px solid var(--c);padding:12px 14px}
+.c .t{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+.c .t b{font-size:18px;color:var(--c)}
+.c .t span{font-family:'Noto Serif',serif;font-size:14px;color:var(--mut);direction:ltr}
+.c .ar{font-size:18px;font-weight:700;margin:0 0 4px}
+.c .fr{margin:0;color:var(--mut)}
+.c.cache{display:none}
+.vide{display:none;color:var(--mut);text-align:center;padding:20px}
+.btn-print{display:block;width:100%;margin-top:26px;background:#2ecc71;color:#fff;border:none;padding:14px;border-radius:10px;font:700 18px 'Tajawal',sans-serif;cursor:pointer}
+@media print{body{background:#fff;padding:0;font-size:13px}.btn-print,.outils{display:none}.etape,.c,.pt{break-inside:avoid;box-shadow:none}.hero,.etape .nom{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body><div class="wrap">
+<div class="hero"><span class="k">🧭 أداة منهجيّة · القسم النّهائيّ</span><h1>منهجيّة التّقرير</h1><p>كيف أقدّم وثيقة مكتوبة أو سمعيّة بصريّة وأحلّلها في تقرير منظّم؟</p><p lang="fr">Méthodologie du compte rendu · Terminale</p></div>
+
+<h2>🎯 ما المطلوب في التّقرير ؟ <small lang="fr">Ce que l'on attend</small></h2>
+<p lang="fr" style="text-align:right;margin:0 0 6px">Dans un compte rendu, l'élève doit exploiter les informations extraites du texte pour rédiger un compte rendu dans lequel il/elle abordera les points suivants :</p>
+<div class="trio">
+<div class="pt" style="--c:#2f80c4"><div class="ic">🗺️</div><h3>السّياق <span lang="fr">Le contexte</span></h3><p lang="fr">Le thème principal du document, la situation, les personnages / les personnes, etc.</p></div>
+<div class="pt" style="--c:#8e44ad"><div class="ic">💬</div><h3>المعنى <span lang="fr">Le sens</span></h3><p lang="fr">Les évènements, les informations, les points de vue, les éventuels éléments implicites, etc.</p></div>
+<div class="pt" style="--c:#d35400"><div class="ic">🎯</div><h3>الهدف <span lang="fr">Le but</span></h3><p lang="fr">La fonction du document (relater, informer, convaincre, critiquer, dénoncer, divertir, etc.), les destinataires et le style (informatif, fictionnel, humoristique, critique, etc.).</p></div>
+</div>
+
+<h2>🧱 مراحل التّقرير <small lang="fr">Les trois parties</small></h2>
+<div class="etape" style="--c:#2f80c4"><div class="nom"><span class="n">①</span><b>التّقديم</b><span lang="fr">Introduction</span></div>
+<div class="col"><h4>يتمّ تقديم الوثيقة بذكر المعلومات التّالية :</h4><ul>
+<li><b>العنوان :</b> الوثيقة بعنوان <em>...</em></li>
+<li><b>النّوع :</b> هي نصّ (سرديّ، وصفيّ، حواريّ، حجاجيّ) | مقال صحفيّ | تقرير | مقطع سمعيّ بصريّ | ...</li>
+<li><b>المصدر :</b> مقتطف من <em>...</em>، بقلم <em>...</em></li>
+<li><b>الموضوع :</b> تتمحور هذه الوثيقة حول <em>...</em></li>
+<li><b>المحور :</b> تندرج ضمن محور <em>...</em></li></ul></div>
+<div class="col" lang="fr"><h4>Présenter le document en mentionnant :</h4><ul>
+<li><b>Titre</b> : « Le document s'intitule... »</li>
+<li><b>Type</b> : « C'est un texte / article / reportage / vidéo... »</li>
+<li><b>Source</b> : « Il est extrait de... / écrit par... »</li>
+<li><b>Sujet</b> : « Le document traite de... »</li>
+<li><b>Axe</b> : « Il s'inscrit dans l'axe... »</li></ul></div></div>
+
+<div class="etape" style="--c:#8e44ad"><div class="nom"><span class="n">②</span><b>الجوهر</b><span lang="fr">Développement</span></div>
+<div class="col"><h4>استخراج المعلومات الرّئيسيّة وتحليلها والتّعليق عليها :</h4><ul>
+<li><b>الأفكار الأساسيّة :</b> استخراج أهمّ الأفكار الواردة في الوثيقة.</li>
+<li><b>المعاني الضّمنيّة :</b> استخراج الرّسائل الضّمنيّة الواردة في الوثيقة.</li></ul></div>
+<div class="col" lang="fr"><h4>Résumer et analyser le contenu :</h4><ul>
+<li><b>Idées principales</b> : les informations essentielles.</li>
+<li><b>Sens implicite</b> : ton, message caché.</li></ul></div></div>
+
+<div class="etape" style="--c:#d35400"><div class="nom"><span class="n">③</span><b>الخلاصة</b><span lang="fr">Conclusion</span></div>
+<div class="col"><h4>في الخلاصة يختم المتعلّم العمل بذكر العناصر التّالية :</h4><ul>
+<li><b>هدف الوثيقة :</b> الإخبار، الإقناع، النّقد، ...</li>
+<li><b>الخيط الرّابط بين الوثيقة والمحور :</b> ربط الوثيقة بالمحور المدروس.</li>
+<li><b>فتح آفاق (اختياريّ) :</b> فتح أفق للتّفكير.</li></ul></div>
+<div class="col" lang="fr"><h4>Clore le compte rendu :</h4><ul>
+<li><b>But du document</b> : informer / convaincre / dénoncer...</li>
+<li><b>Lien avec la thématique</b> : rattacher au thème étudié.</li>
+<li><b>Ouverture (facultative)</b> : élargir la réflexion.</li></ul></div></div>
+
+<h2 id="connecteurs">🔗 جدول أدوات الرّبط المنطقيّ <small lang="fr">Tableau des connecteurs logiques</small></h2>
+<div class="outils"><input type="search" id="q" placeholder="🔎 ابحث عن أداة ربط أو علاقة منطقيّة... / Rechercher un connecteur" aria-label="بحث"></div>
+<div class="cx" id="cx">
+<div class="c" style="--c:#2f80c4"><div class="t"><b>الافتراض</b><span lang="fr">La supposition</span></div><p class="ar">ربّما، لعلّ، من الممكن، من المحتمل، من المتوقّع، أفترض أنّ، لنفترض أنّ، لنقل...</p><p class="fr" lang="fr">Peut-être, il se peut que, probablement, sans doute, on peut supposer que, imaginons que...</p></div><div class="c" style="--c:#c0392b"><div class="t"><b>الاستثناء</b><span lang="fr">L'exception</span></div><p class="ar">ما عدا، باستثناء...</p><p class="fr" lang="fr">Sauf, à l'exception de, hormis, excepté...</p></div><div class="c" style="--c:#7f8c8d"><div class="t"><b>التّقييد</b><span lang="fr">La restriction</span></div><p class="ar">على كلّ حال، في الحقيقة، فعلًا...</p><p class="fr" lang="fr">En tout cas, en réalité, en fait, effectivement...</p></div><div class="c" style="--c:#d35400"><div class="t"><b>الخاتمة</b><span lang="fr">Pour conclure</span></div><p class="ar">في النّهاية، وفي الختام، نتيجة لذلك، خلاصة ذلك أنّ...</p><p class="fr" lang="fr">En conclusion, pour finir, en résumé, finalement, ainsi...</p></div><div class="c" style="--c:#8e44ad"><div class="t"><b>الرّأي الشّخصيّ</b><span lang="fr">L'opinion personnelle</span></div><p class="ar">حسب رأيي، من وجهة نظري، أرى أنّ، أعتقد أنّ، أظنّ أنّ، من الأحسن أن، من الأفضل أن، من المؤسف أنّ...</p><p class="fr" lang="fr">À mon avis, selon moi, je pense que, je crois que, je trouve que, il vaut mieux, malheureusement...</p></div><div class="c" style="--c:#17a085"><div class="t"><b>العطف</b><span lang="fr">La coordination</span></div><p class="ar">و، ثمّ</p><p class="fr" lang="fr">Et, puis, ensuite, de plus...</p></div><div class="c" style="--c:#27ae60"><div class="t"><b>الإضافة</b><span lang="fr">La subordination</span></div><p class="ar">كما، أيضًا، إلى جانب ذلك، بالإضافة إلى ذلك، أضف إلى ذلك...</p><p class="fr" lang="fr">De plus, également, en outre, par ailleurs, d'ailleurs...</p></div><div class="c" style="--c:#2471a3"><div class="t"><b>التّفسير</b><span lang="fr">L'explication</span></div><p class="ar">من ذلك، والدّليل على ذلك، مثلًا، ونستدلّ على ذلك بـ...</p><p class="fr" lang="fr">En effet, c'est-à-dire, par exemple, en d'autres termes...</p></div><div class="c" style="--c:#b9770e"><div class="t"><b>السّببيّة</b><span lang="fr">La causalité</span></div><p class="ar">بسبب، نتيجة لـ، لأنّ، بما أنّ، إذ إنّ...</p><p class="fr" lang="fr">Parce que, puisque, car, étant donné que, du fait que...</p></div><div class="c" style="--c:#a93226"><div class="t"><b>النّتيجة</b><span lang="fr">La conséquence</span></div><p class="ar">والنّتيجة أنّ، إذن، والخلاصة أنّ، ونخلص إلى، هذا يؤدّي إلى...</p><p class="fr" lang="fr">Donc, ainsi, par conséquent, en conséquence, cela entraîne...</p></div><div class="c" style="--c:#1d6e5f"><div class="t"><b>التّعداد</b><span lang="fr">L'énumération</span></div><p class="ar">أوّلًا، ثانيًا، ثالثًا، أخيرًا، في البداية، في النّهاية، من جهة... ومن جهة أخرى...</p><p class="fr" lang="fr">Premièrement, deuxièmement, troisièmement, enfin, d'un côté... de l'autre côté...</p></div><div class="c" style="--c:#6c3483"><div class="t"><b>الهدف</b><span lang="fr">Le but</span></div><p class="ar">لأجل، حتّى، لكي...</p><p class="fr" lang="fr">Pour, afin de, dans le but de, en vue de...</p></div><div class="c" style="--c:#922b21"><div class="t"><b>التّعارض</b><span lang="fr">L'opposition</span></div><p class="ar">لكن، إلّا أنّ، غير أنّ، على الرّغم من...</p><p class="fr" lang="fr">Mais, cependant, toutefois, pourtant, malgré, bien que...</p></div>
+</div><p class="vide" id="vide">لا توجد نتيجة / Aucun résultat</p>
+
+<button type="button" class="btn-print" onclick="window.print()">🖨️ طباعة / حفظ كملفّ PDF</button>
+</div><script>
+var q=document.getElementById('q'),cs=[].slice.call(document.querySelectorAll('.c'));
+function norm(s){return s.toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+q.addEventListener('input',function(){var v=norm(q.value.trim()),n=0;cs.forEach(function(c){var ok=!v||norm(c.textContent).indexOf(v)>=0;c.classList.toggle('cache',!ok);if(ok)n++});
+document.getElementById('vide').style.display=n?'none':'block'});
+</script><script src="progression.js"></script><script src="nav.js"></script>
+</body></html>
