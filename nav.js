@@ -87,7 +87,7 @@
   document.body.appendChild(hote);
 })();
 
-/* Logo en haut de chaque fiche et signature en bas des PDF (bouton « حفظ PDF »).
+/* Logo en haut de chaque fiche et signature dans l'en-tête de chaque page des PDF (bouton « حفظ PDF »).
    Pour changer la signature : modifier la ligne SIGNATURE. */
 (function () {
   var SIGNATURE = "M. Fatnassi, enseignant de la langue arabe 2D";
@@ -103,8 +103,11 @@
     ".lv-signature{display:none}" +
     "@media print{#nav-lv-arabe,.lv-cale{display:none!important}html,body{padding:0!important;margin:0!important;min-height:0!important}.lv-logo{padding:0;margin-bottom:12px}" +
     ".container,.wrap{margin-bottom:0!important;padding-bottom:0!important}.container>.tab-content:last-of-type{padding-bottom:0!important}.container>.tab-content:last-of-type>:last-child{margin-bottom:0!important}" +
-    ".lv-signature{display:block;direction:ltr;text-align:left;margin:10px 0 0;padding:0 4px;color:#000;font:600 14px/1.5 'Noto Serif',Georgia,serif;break-inside:avoid;break-before:avoid}" +
-    // le dernier onglet ne doit pas renvoyer la signature seule sur une page vide
+    // body devient un tableau à l'impression : son en-tête se répète en haut de chaque page
+    "body{display:table!important;table-layout:fixed;width:100%!important}" +
+    ".lv-signature{display:table-header-group;break-inside:avoid}" +
+    ".lv-signature span{display:block;direction:ltr;text-align:left;margin:0 0 14px;padding:0 4px 6px;border-bottom:1px solid #999;color:#000;font:600 13px/1.4 'Noto Serif',Georgia,serif}" +
+    // le dernier onglet ne doit pas ajouter une page vide
     ".container>.tab-content:last-of-type{page-break-after:auto!important;break-after:auto!important}}";
   document.head.appendChild(css);
 
@@ -113,7 +116,7 @@
   logo.innerHTML = '<img src="' + LOGO + '" width="359" height="90" alt="ISC, établissement partenaire de l\'AEFE">';
   page.parentNode.insertBefore(logo, page);
 
-  var sign = document.createElement("p");
-  sign.className = "lv-signature"; sign.lang = "fr"; sign.textContent = SIGNATURE;
-  page.parentNode.insertBefore(sign, page.nextSibling);
+  var sign = document.createElement("div");
+  sign.className = "lv-signature"; sign.lang = "fr"; sign.innerHTML = "<span>" + SIGNATURE + "</span>";
+  document.body.insertBefore(sign, document.body.firstChild);
 })();
