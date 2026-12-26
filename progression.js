@@ -38,7 +38,9 @@ window.NIVEAUX = [
     { ar:"اللّغات", fr:"Langages", seqs:[
       { intro:true, ar:"مدخل إلى المحور", fr:"Introduction à l'axe", res:[
         { type:"fiche", ar:"خريطة ذهنيّة: اللّغة، مفهومها ووظائفها", href:"3e-carte-mentale-langages.html",
-          acts:["تواصل شفويّ","المعجم"] } ]},
+          acts:["تواصل شفويّ"] },
+        { type:"fiche", ar:"بطاقة المعجم: اللّغات، عربيّ - فرنسيّ بالصّور", href:"3e-fiche-lexique-langages.html",
+          acts:["المعجم"] } ]},
       { ar:"الفنّ: مدرسة تونس في الرّسم", fr:"L'art : l'école de Tunis en peinture", res:[] },
       { ar:"الغرافيتي", fr:"Le graffiti", res:[
         { type:"fiche", ar:"ورقة العمل: الغرافيتي، فنّ التّعبير والتّمرّد", href:"3e-fiche-graffiti.html",

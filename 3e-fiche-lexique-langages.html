@@ -1,0 +1,165 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>بطاقة المعجم: اللّغات - القسم الثّالث</title><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Noto+Naskh+Arabic:wght@600;700&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet"><style>
+
+:root{--p:#2c3e50;--s:#3498db;--l:#ecf0f1;--ok:#2ecc71;--bg:#f8f9fa;--card:#fff;--tx:#333;--in:#fafbfc}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#15191d;--card:#1f252b;--tx:#e6e9ec;--l:#34404a;--in:#262d34}}
+:root[data-theme=dark]{--bg:#15191d;--card:#1f252b;--tx:#e6e9ec;--l:#34404a;--in:#262d34}
+html{scroll-padding-top:env(safe-area-inset-top,0)}
+body{font-family:'Tajawal',sans-serif,Arial;background:var(--bg);color:var(--tx);margin:0;padding:20px;padding-top:calc(20px + env(safe-area-inset-top,0));padding-bottom:calc(20px + env(safe-area-inset-bottom,0));line-height:1.6}
+.container{max-width:1000px;margin:0 auto;background:var(--card);border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,.1);overflow:hidden}
+.header{background:var(--p);color:#fff;padding:30px 20px;text-align:center;border-bottom:5px solid var(--s)}
+.header h1{margin:0 0 10px;font-size:28px}.header h2{margin:0;font-size:20px;font-weight:500;color:#bdc3c7}
+.header p{margin:10px 0 0}
+.name-box{padding:20px 30px;background:var(--l);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.name-box input{flex:1;min-width:200px;max-width:50%}
+.tabs{display:flex;border-bottom:2px solid var(--l);flex-wrap:wrap}
+.tab-btn{flex:1;min-width:120px;padding:15px;background:none;border:none;border-bottom:4px solid transparent;font:700 16px 'Tajawal',sans-serif;color:#7f8c8d;cursor:pointer}
+.tab-btn:hover{color:var(--s)}.tab-btn.active{color:var(--s);border-bottom-color:var(--s)}
+.tab-content{display:none;padding:30px}.tab-content.active{display:block}
+.qb{background:var(--card);border:1px solid var(--l);border-radius:10px;padding:20px;margin-bottom:25px}
+.qb h3{color:var(--p);margin:0 0 12px;display:flex;gap:10px;align-items:flex-start;font-size:18px}
+:root[data-theme=dark] .qb h3,:root:not([data-theme=light]) .qb h3{color:inherit}
+.qn{flex:none;display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--s);color:#fff;align-items:center;justify-content:center;font-size:15px}
+input[type=text],textarea,select{width:100%;padding:12px;border:2px solid var(--l);border-radius:8px;font:16px 'Tajawal',sans-serif;box-sizing:border-box;background:var(--in);color:var(--tx)}
+input:focus,textarea:focus,select:focus{border-color:var(--s);outline:none}
+textarea{resize:vertical;min-height:100px}textarea.s{min-height:60px;margin-bottom:10px}
+label{display:block;margin:6px 0 4px;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:var(--l);padding:15px;border-radius:10px;text-align:center}
+.card input{margin-top:10px}
+.card img{width:100%;height:230px;object-fit:cover;object-position:center 20%;border-radius:8px;display:block}
+.stim{display:block;max-width:340px;width:100%;margin:0 auto 15px;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.ph{height:180px;background:#ddd;border:2px dashed #bdc3c7;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7f8c8d}
+table{width:100%;border-collapse:collapse;margin:15px 0}
+th,td{border:1px solid #ddd;padding:10px;text-align:right}th{background:var(--p);color:#fff}
+.fr{direction:ltr;text-align:left}
+.tw{overflow-x:auto}
+.reading{background:#fff8e1;color:#333;padding:25px;border-right:5px solid #f1c40f;border-radius:8px;font-size:18px;line-height:1.9;margin-bottom:25px}
+.reading .fl{float:left;width:240px;max-width:40%;margin:0 20px 10px 0}
+@media (max-width:600px){.reading .fl{float:none;max-width:100%;margin:0 auto 15px}}
+.reading::after{content:"";display:block;clear:both}
+.bios{background:#e8f4f8;color:#333;padding:20px;border-radius:8px;font-size:15px;margin-bottom:25px}.bios strong{color:#2471a3}
+.video{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;margin-bottom:10px}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.sel{display:flex;gap:10px;align-items:center;margin-bottom:10px}.sel label{width:170px;margin:0}
+.radio{display:block;margin-bottom:10px;cursor:pointer;font-size:18px}.radio input{width:auto}
+.btn-print{display:block;width:100%;background:var(--ok);color:#fff;border:none;padding:15px;font:700 18px 'Tajawal',sans-serif;cursor:pointer}
+@media print{body{background:#fff;padding:0}.container{box-shadow:none;max-width:100%}.tabs,.btn-print{display:none}
+.tab-content{display:block!important;padding:10px 0;page-break-after:always}.video,.vlink{display:none}.qb{break-inside:avoid;border:1px solid #000}}
+.sel select{flex:1}label input[type=radio]{width:auto;margin-left:8px}
+.header{background:#17463d;border-bottom-color:#e67e22}
+.qn{background:#1d6e5f}
+.tab-btn:hover,.tab-btn.active{color:#1d6e5f;border-bottom-color:#1d6e5f}
+.consigne{background:#eaf5f2;color:#17463d;border-radius:8px;padding:10px 14px;margin:0 0 15px;font-size:16px}
+.tip{background:#fdf2e9;color:#5a3a1a;border-radius:8px;padding:8px 12px;margin:0 0 10px;font-size:15px}
+.tip a{color:#a04000;font-weight:700}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills label{margin:0;background:var(--l);border-radius:20px;padding:7px 15px;cursor:pointer;font-weight:500}
+.pills label:has(input:checked){background:#1d6e5f;color:#fff}
+.pills input{display:none}
+.reading p{margin:0 0 14px}
+.reading h3{margin:0 0 14px;text-align:center;font-size:22px;color:#5a4400}
+.src{font-size:15px;color:#7a6a3a;border-top:1px dashed #e0c870;padding-top:8px;margin-top:10px}
+.carte{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:-8px 0 25px}
+.carte span{background:var(--l);border-radius:10px;padding:6px 12px;font-size:15px}
+.carte b{color:#1d6e5f}
+.tf td:nth-child(2),.tf td:nth-child(3),.tf th:nth-child(2),.tf th:nth-child(3){width:60px;text-align:center}
+.ext{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.ext div{background:var(--l);border-radius:10px;padding:10px}
+.ext b{display:block;margin-bottom:6px}
+.sujets{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:10px 0 18px}
+.sujet{display:block;margin:0;cursor:pointer;border:2px solid var(--l);border-radius:12px;padding:14px;background:var(--card);transition:.15s}
+.sujet:hover{border-color:#1d6e5f}
+.sujet:has(input:checked){border-color:#e67e22;background:#fff6ee;color:#333}
+.sujet input{display:none}
+.sujet .ty{display:inline-block;background:#1d6e5f;color:#fff;border-radius:6px;padding:2px 10px;font-weight:700;margin-bottom:8px}
+.sujet p{margin:6px 0 0;font-weight:400;line-height:1.7}
+.cpt{font-size:14px;color:#7f8c8d;text-align:left;margin-top:4px}
+
+.header{background:#1b3f73;border-bottom-color:#e67e22}
+.qn{background:#1f5aa6}.tab-btn:hover,.tab-btn.active{color:#1f5aa6;border-bottom-color:#1f5aa6}
+.pills label:has(input:checked){background:#1f5aa6}
+.modele{background:#fff8e1;color:#333;border-right:5px solid #f1c40f;border-radius:8px;padding:18px 22px;font-size:18px;line-height:1.95;margin-bottom:14px}
+.modele b.t{display:block;color:#b3261e;font-size:19px;margin-bottom:4px}
+.modele ul{margin:0;padding-inline-start:22px}.modele li{margin-bottom:8px}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:10px;direction:ltr;margin:0 0 12px}
+.photos figure{margin:0;direction:rtl;text-align:center;font-size:15px}.photos img{width:100%;border-radius:8px;display:block}
+.car{display:block;width:100%;max-width:640px;margin:0 auto 8px;border-radius:10px;background:#fff}
+.nuage{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 26px;padding:24px 10px;background:#fff;border-radius:12px;font-weight:700;line-height:1.35}
+.frb{direction:ltr;text-align:left;font-family:'Noto Serif',Georgia,serif}.frb li{margin-bottom:7px}.frb h3{direction:ltr}
+.check label{display:flex;gap:10px;align-items:flex-start;margin:0 0 9px;font-weight:400}.check input{margin-top:6px;flex:none;width:17px;height:17px}
+.conj th,.conj td{text-align:center}.conj .grp td{background:var(--l);font-weight:700}.conj .pr{font-weight:700}
+.deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.mots{display:flex;flex-wrap:wrap;gap:8px}.mots span{background:var(--l);border-radius:20px;padding:6px 14px}
+.lx{display:grid;grid-template-columns:minmax(150px,240px) 1fr;gap:10px;align-items:center;margin-bottom:9px}.lx span{direction:ltr;text-align:left;font-family:'Noto Serif',Georgia,serif}
+.trou input{display:inline-block;width:190px;padding:6px 10px;margin:0 4px}.trou p{margin:0 0 12px;line-height:2.2}
+.pf{border-radius:10px;padding:12px 16px;background:var(--l);margin-bottom:10px}
+@media (max-width:560px){.photos{gap:6px}.tab-content{padding:18px 14px}.lx{grid-template-columns:1fr;gap:3px}}
+@media print{.photos,.modele,.car{break-inside:avoid}.tab-content{page-break-after:auto!important}}
+
+/* Fiche lexique arabe-français avec icônes (icônes : lucide.dev, licence ISC) */
+.lxs{margin-bottom:30px}.lxs h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 14px;padding:9px 18px;border-radius:10px;background:var(--c);color:#fff;font-size:20px}
+.lxs h3 span,.mot .f{direction:ltr;font-family:'Noto Serif',Georgia,serif}.lxs h3 span{font-size:15px;font-weight:400}
+.lxg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:14px}
+.mot{border:2px solid var(--c);border-radius:14px;padding:14px 8px 12px;text-align:center;background:#fff;color:#1c2a3f;display:flex;flex-direction:column;align-items:center}
+.mot i{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--f);color:var(--c)}
+.mot svg{width:36px;height:36px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.mot b{font:700 25px/1.75 'Noto Naskh Arabic','Tajawal',serif}
+.mot small{font:600 16px/1.6 'Noto Naskh Arabic','Tajawal',serif;color:#56607a}
+.mot .f{font-size:15px;line-height:1.4;margin-top:auto;padding-top:4px}
+.outil{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:22px}.outil p{margin:0;flex:1;min-width:220px}
+.outil button{font:700 16px 'Tajawal',sans-serif;padding:11px 20px;border:0;border-radius:30px;background:#1f5aa6;color:#fff;cursor:pointer}
+.outil button:focus-visible,.rv:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+.rv{display:none;font:700 15px 'Tajawal',sans-serif;margin-top:auto;padding:5px 16px;border:1.5px dashed var(--c);border-radius:20px;background:var(--f);color:#1c2a3f;cursor:pointer}
+.test .mot:not(.vu) .f{display:none}.test .mot:not(.vu) .rv{display:inline-block}
+@media (max-width:420px){.lxg{grid-template-columns:1fr 1fr;gap:10px}.mot b{font-size:22px}}
+@page{size:A4;margin:9mm}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.outil,.rv{display:none!important}.mot .f{display:block!important}
+.header{padding:8px!important;border-bottom-width:3px}.header h1,.header p{display:none}.header h2{color:#fff}
+.lv-logo{margin-bottom:6px!important}.lv-logo img{width:180px!important}#t1{padding:8px 0 0!important}
+.lxs{margin-bottom:9px}.lxs h3{padding:3px 14px;margin-bottom:7px;font-size:16px;break-after:avoid}.lxs h3 span{font-size:12px}
+.lxg{grid-template-columns:repeat(5,1fr);gap:7px}.mot{padding:5px 4px;border-width:1.5px;border-radius:10px;break-inside:avoid}
+.mot i{width:38px;height:38px}.mot svg{width:23px;height:23px}.mot b{font-size:18px;line-height:1.55}.mot small{font-size:12.5px;line-height:1.35}.mot .f{font-size:12px;line-height:1.25;padding-top:1px}}
+</style></head><body><div class="container"><div class="header"><h1>🏫 المدرسة الدّوليّة بقرطاج</h1><h2>المحور الثّاني : اللّغات · بطاقة المعجم</h2><p>مدخل إلى المحور : معجم عربيّ - فرنسيّ بالصّور</p></div>
+<div id="t1" class="tab-content active">
+<div class="outil"><p>أتعلّم الكلمات، ثمّ أخفي الفرنسيّة وأختبر نفسي.</p><button type="button" id="test" aria-pressed="false">🙈 أخفي الفرنسيّة</button></div>
+<section class="lxs" style="--c:#1d5fb0;--f:#e3eefb"><h3>المفهوم: ما هي اللّغة؟<span lang="fr">Le concept</span></h3><ul class="lxg">
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6" /><path d="m4 14 6-6 2-3" /><path d="M2 5h12" /><path d="M7 2h1" /><path d="m22 22-5-10-5 10" /><path d="M14 18h6" /></svg></i><b>لُغَة</b><small>ج. لُغَات</small><span class="f" lang="fr">une langue, un langage</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z" /><rect x="3" y="14" width="7" height="7" rx="1" /><circle cx="17.5" cy="17.5" r="3.5" /></svg></i><b>رَمْز</b><small>ج. رُمُوز</small><span class="f" lang="fr">un symbole, un signe</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 21h8" /><path d="m15 5 4 4" /><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></svg></i><b>مَكْتُوبَة</b><span class="f" lang="fr">écrite</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0" /><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4" /></svg></i><b>مَسْمُوعَة</b><span class="f" lang="fr">entendue, orale</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5" /><path d="M20 21a8 8 0 0 0-16 0" /></svg></i><b>إِنْسَان</b><span class="f" lang="fr">un être humain</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /></svg></i><b>يَسْتَعْمِلُ</b><span class="f" lang="fr">il utilise</span><button type="button" class="rv">أكتشف</button></li>
+</ul></section>
+<section class="lxs" style="--c:#b84a09;--f:#fdeee3"><h3>الوظائف: لماذا نستعمل اللّغة؟<span lang="fr">Les fonctions</span></h3><ul class="lxg">
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg></i><b>وَظِيفَة</b><small>ج. وَظَائِف</small><span class="f" lang="fr">une fonction, un rôle</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" /></svg></i><b>تَوَاصُل</b><span class="f" lang="fr">la communication</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.8 5.8 0 0 1 .029 2.758L2 20" /><path d="M19.8 17.8a7.5 7.5 0 0 0 .003-10.603" /><path d="M17 15a3.5 3.5 0 0 0-.025-4.975" /></svg></i><b>تَعْبِير</b><span class="f" lang="fr">l’expression</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v3" /><path d="M16 2v3" /><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18" /><path d="M8 13h.01" /><path d="M12 13h.01" /><path d="M16 13h.01" /><path d="M8 17h.01" /><path d="M12 17h.01" /><path d="M16 17h.01" /></svg></i><b>الحَيَاة اليَوْمِيَّة</b><span class="f" lang="fr">la vie quotidienne</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></svg></i><b>رَأْي</b><small>ج. آرَاء</small><span class="f" lang="fr">une opinion</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" /></svg></i><b>مَوْقِف</b><small>ج. مَوَاقِف</small><span class="f" lang="fr">une prise de position</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg></i><b>مَشَاعِر</b><span class="f" lang="fr">des sentiments</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 10V9" /><path d="M16.472 15a6 6 0 0 1-8.943 0" /><path d="M9 10V9" /><circle cx="12" cy="12" r="10" /></svg></i><b>أَحَاسِيس</b><span class="f" lang="fr">des sensations, des émotions</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg></i><b>الدِّفَاع عَنْ</b><span class="f" lang="fr">la défense de</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" /><path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14" /><path d="M8 6v8" /></svg></i><b>قَضِيَّة</b><small>ج. قَضَايَا</small><span class="f" lang="fr">une cause</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h.01" /><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20" /><path d="m20 7 2 .5-2 .5" /><path d="M10 18v3" /><path d="M14 17.75V21" /><path d="M7 18a6 6 0 0 0 3.84-10.61" /></svg></i><b>حُرِّيَّة</b><span class="f" lang="fr">la liberté</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3" /><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" /><path d="m21 3 1 11h-2" /><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" /><path d="M3 4h8" /></svg></i><b>تَسَامُح</b><span class="f" lang="fr">la tolérance</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" /><path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" /></svg></i><b>الحِفَاظ عَلَى البِيئَة</b><span class="f" lang="fr">la protection de l’environnement</span><button type="button" class="rv">أكتشف</button></li>
+</ul></section>
+<section class="lxs" style="--c:#14795a;--f:#e2f4ec"><h3>الفنون: كيف نستعمل اللّغة في الفنّ؟<span lang="fr">Les arts</span></h3><ul class="lxg">
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /><circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /><circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /><circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /><circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg></i><b>فَنّ</b><small>ج. فُنُون</small><span class="f" lang="fr">un art</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></i><b>أَدَب</b><span class="f" lang="fr">la littérature</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.086 18.412A2 2 0 0 1 12.67 19H5v-7.672a2 2 0 0 1 .586-1.414L11.75 3.75a6 6 0 1 1 8.49 8.49z" /><path d="M16 8 2 22" /><path d="M17.488 15H9" /></svg></i><b>شِعْر</b><span class="f" lang="fr">la poésie</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /><path d="M8 11h8" /><path d="M8 7h6" /></svg></i><b>نَثْر</b><span class="f" lang="fr">la prose</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 10 3 3" /><path d="M6.5 21A3.5 3.5 0 1 0 3 17.5a2.62 2.62 0 0 1-.708 1.792A1 1 0 0 0 3 21z" /><path d="M9.969 17.031 21.378 5.624a1 1 0 0 0-3.002-3.002L6.967 14.031" /></svg></i><b>كَالِيغْرَافِي</b><span class="f" lang="fr">la calligraphie</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 11h.01" /><path d="M14 6h.01" /><path d="M18 6h.01" /><path d="M6.5 13.1h.01" /><path d="M22 5c0 9-4 12-6 12s-6-3-6-12q0-3 6-3c6 0 6 1 6 3" /><path d="M17.4 9.9c-.8.8-2 .8-2.8 0" /><path d="M10.1 7.1C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4.9-.5 1.9-2.1 1.9-4.7" /><path d="M9.1 16.5c.3-1.1 1.4-1.7 2.4-1.4" /></svg></i><b>مَسْرَح</b><span class="f" lang="fr">le théâtre</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12" /><path d="M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2s-2.775-3.369-1.5-4.5" /><circle cx="16" cy="7" r="5" /></svg></i><b>غِنَاء</b><span class="f" lang="fr">le chant</span><button type="button" class="rv">أكتشف</button></li>
+<li class="mot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12.296 3.464 3.02 3.956" /><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z" /><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><path d="m6.18 5.276 3.1 3.899" /></svg></i><b>سِينِمَا</b><span class="f" lang="fr">le cinéma</span><button type="button" class="rv">أكتشف</button></li>
+</ul></section>
+</div>
+<button type="button" class="btn-print" onclick="window.print()">🖨️ طباعة / حفظ كملفّ PDF</button></div><script>function openTab(e,id){document.querySelectorAll('.tab-content').forEach(function(t){t.classList.remove('active')});document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active')});document.getElementById(id).classList.add('active');e.currentTarget.classList.add('active');}
+function fit(t){t.style.height='auto';t.style.height=t.scrollHeight+'px'}
+document.querySelectorAll('textarea').forEach(function(t){t.addEventListener('input',function(){fit(t)})});
+window.addEventListener('beforeprint',function(){document.querySelectorAll('textarea').forEach(fit)});(function(){var z=document.getElementById('t1'),b=document.getElementById('test');
+b.onclick=function(){var on=z.classList.toggle('test');b.setAttribute('aria-pressed',on);b.textContent=on?'👀 أظهر الفرنسيّة':'🙈 أخفي الفرنسيّة';z.querySelectorAll('.vu').forEach(function(m){m.classList.remove('vu')})};
+z.addEventListener('click',function(e){if(e.target.className==='rv')e.target.parentNode.classList.add('vu')})})();</script><script src="progression.js"></script><script src="nav.js"></script>
+</body></html>
