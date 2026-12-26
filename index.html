@@ -352,7 +352,7 @@ function ouvrir(id,depuis,axe){
     const seqs=a.seqs.length? a.seqs.map((s,j)=>{
       const res=s.res.map(resHTML).join("");
       return `<li class="seq${s.res.length?"":(passe(i,j)?" fait":" vide")}">
-        <div class="seq-t"><span class="n">المبحث ${nombre(j+1)}</span><b>${esc(s.ar)}</b>
+        <div class="seq-t">${s.intro?"":`<span class="n">المبحث ${nombre(j+1-a.seqs.slice(0,j).filter(x=>x.intro).length)}</span>`}<b>${esc(s.ar)}</b>
           ${courant===i+"-"+j?'<span class="badge">الدرس الحاليّ</span>':""}
           ${s.res.length?"":(passe(i,j)?'<span class="bientot">أُنجز في القسم</span>':'<span class="bientot">قريبًا</span>')}</div>
         <span class="fr" lang="fr">${esc(s.fr)}</span>

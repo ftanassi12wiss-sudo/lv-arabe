@@ -1,0 +1,162 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>مدخل إلى محور اللّغات: خريطة ذهنيّة - القسم الثّالث</title><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Noto+Serif:wght@400;600&family=Aref+Ruqaa:wght@400;700&family=Playpen+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet"><style>
+
+:root{--p:#2c3e50;--s:#3498db;--l:#ecf0f1;--ok:#2ecc71;--bg:#f8f9fa;--card:#fff;--tx:#333;--in:#fafbfc}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#15191d;--card:#1f252b;--tx:#e6e9ec;--l:#34404a;--in:#262d34}}
+:root[data-theme=dark]{--bg:#15191d;--card:#1f252b;--tx:#e6e9ec;--l:#34404a;--in:#262d34}
+html{scroll-padding-top:env(safe-area-inset-top,0)}
+body{font-family:'Tajawal',sans-serif,Arial;background:var(--bg);color:var(--tx);margin:0;padding:20px;padding-top:calc(20px + env(safe-area-inset-top,0));padding-bottom:calc(20px + env(safe-area-inset-bottom,0));line-height:1.6}
+.container{max-width:1000px;margin:0 auto;background:var(--card);border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,.1);overflow:hidden}
+.header{background:var(--p);color:#fff;padding:30px 20px;text-align:center;border-bottom:5px solid var(--s)}
+.header h1{margin:0 0 10px;font-size:28px}.header h2{margin:0;font-size:20px;font-weight:500;color:#bdc3c7}
+.header p{margin:10px 0 0}
+.name-box{padding:20px 30px;background:var(--l);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.name-box input{flex:1;min-width:200px;max-width:50%}
+.tabs{display:flex;border-bottom:2px solid var(--l);flex-wrap:wrap}
+.tab-btn{flex:1;min-width:120px;padding:15px;background:none;border:none;border-bottom:4px solid transparent;font:700 16px 'Tajawal',sans-serif;color:#7f8c8d;cursor:pointer}
+.tab-btn:hover{color:var(--s)}.tab-btn.active{color:var(--s);border-bottom-color:var(--s)}
+.tab-content{display:none;padding:30px}.tab-content.active{display:block}
+.qb{background:var(--card);border:1px solid var(--l);border-radius:10px;padding:20px;margin-bottom:25px}
+.qb h3{color:var(--p);margin:0 0 12px;display:flex;gap:10px;align-items:flex-start;font-size:18px}
+:root[data-theme=dark] .qb h3,:root:not([data-theme=light]) .qb h3{color:inherit}
+.qn{flex:none;display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--s);color:#fff;align-items:center;justify-content:center;font-size:15px}
+input[type=text],textarea,select{width:100%;padding:12px;border:2px solid var(--l);border-radius:8px;font:16px 'Tajawal',sans-serif;box-sizing:border-box;background:var(--in);color:var(--tx)}
+input:focus,textarea:focus,select:focus{border-color:var(--s);outline:none}
+textarea{resize:vertical;min-height:100px}textarea.s{min-height:60px;margin-bottom:10px}
+label{display:block;margin:6px 0 4px;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:var(--l);padding:15px;border-radius:10px;text-align:center}
+.card input{margin-top:10px}
+.card img{width:100%;height:230px;object-fit:cover;object-position:center 20%;border-radius:8px;display:block}
+.stim{display:block;max-width:340px;width:100%;margin:0 auto 15px;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.ph{height:180px;background:#ddd;border:2px dashed #bdc3c7;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7f8c8d}
+table{width:100%;border-collapse:collapse;margin:15px 0}
+th,td{border:1px solid #ddd;padding:10px;text-align:right}th{background:var(--p);color:#fff}
+.fr{direction:ltr;text-align:left}
+.tw{overflow-x:auto}
+.reading{background:#fff8e1;color:#333;padding:25px;border-right:5px solid #f1c40f;border-radius:8px;font-size:18px;line-height:1.9;margin-bottom:25px}
+.reading .fl{float:left;width:240px;max-width:40%;margin:0 20px 10px 0}
+@media (max-width:600px){.reading .fl{float:none;max-width:100%;margin:0 auto 15px}}
+.reading::after{content:"";display:block;clear:both}
+.bios{background:#e8f4f8;color:#333;padding:20px;border-radius:8px;font-size:15px;margin-bottom:25px}.bios strong{color:#2471a3}
+.video{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;margin-bottom:10px}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.sel{display:flex;gap:10px;align-items:center;margin-bottom:10px}.sel label{width:170px;margin:0}
+.radio{display:block;margin-bottom:10px;cursor:pointer;font-size:18px}.radio input{width:auto}
+.btn-print{display:block;width:100%;background:var(--ok);color:#fff;border:none;padding:15px;font:700 18px 'Tajawal',sans-serif;cursor:pointer}
+@media print{body{background:#fff;padding:0}.container{box-shadow:none;max-width:100%}.tabs,.btn-print{display:none}
+.tab-content{display:block!important;padding:10px 0;page-break-after:always}.video,.vlink{display:none}.qb{break-inside:avoid;border:1px solid #000}}
+.sel select{flex:1}label input[type=radio]{width:auto;margin-left:8px}
+.header{background:#17463d;border-bottom-color:#e67e22}
+.qn{background:#1d6e5f}
+.tab-btn:hover,.tab-btn.active{color:#1d6e5f;border-bottom-color:#1d6e5f}
+.consigne{background:#eaf5f2;color:#17463d;border-radius:8px;padding:10px 14px;margin:0 0 15px;font-size:16px}
+.tip{background:#fdf2e9;color:#5a3a1a;border-radius:8px;padding:8px 12px;margin:0 0 10px;font-size:15px}
+.tip a{color:#a04000;font-weight:700}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills label{margin:0;background:var(--l);border-radius:20px;padding:7px 15px;cursor:pointer;font-weight:500}
+.pills label:has(input:checked){background:#1d6e5f;color:#fff}
+.pills input{display:none}
+.reading p{margin:0 0 14px}
+.reading h3{margin:0 0 14px;text-align:center;font-size:22px;color:#5a4400}
+.src{font-size:15px;color:#7a6a3a;border-top:1px dashed #e0c870;padding-top:8px;margin-top:10px}
+.carte{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:-8px 0 25px}
+.carte span{background:var(--l);border-radius:10px;padding:6px 12px;font-size:15px}
+.carte b{color:#1d6e5f}
+.tf td:nth-child(2),.tf td:nth-child(3),.tf th:nth-child(2),.tf th:nth-child(3){width:60px;text-align:center}
+.ext{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.ext div{background:var(--l);border-radius:10px;padding:10px}
+.ext b{display:block;margin-bottom:6px}
+.sujets{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:10px 0 18px}
+.sujet{display:block;margin:0;cursor:pointer;border:2px solid var(--l);border-radius:12px;padding:14px;background:var(--card);transition:.15s}
+.sujet:hover{border-color:#1d6e5f}
+.sujet:has(input:checked){border-color:#e67e22;background:#fff6ee;color:#333}
+.sujet input{display:none}
+.sujet .ty{display:inline-block;background:#1d6e5f;color:#fff;border-radius:6px;padding:2px 10px;font-weight:700;margin-bottom:8px}
+.sujet p{margin:6px 0 0;font-weight:400;line-height:1.7}
+.cpt{font-size:14px;color:#7f8c8d;text-align:left;margin-top:4px}
+
+.header{background:#1b3f73;border-bottom-color:#e67e22}
+.qn{background:#1f5aa6}.tab-btn:hover,.tab-btn.active{color:#1f5aa6;border-bottom-color:#1f5aa6}
+.pills label:has(input:checked){background:#1f5aa6}
+.modele{background:#fff8e1;color:#333;border-right:5px solid #f1c40f;border-radius:8px;padding:18px 22px;font-size:18px;line-height:1.95;margin-bottom:14px}
+.modele b.t{display:block;color:#b3261e;font-size:19px;margin-bottom:4px}
+.modele ul{margin:0;padding-inline-start:22px}.modele li{margin-bottom:8px}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:10px;direction:ltr;margin:0 0 12px}
+.photos figure{margin:0;direction:rtl;text-align:center;font-size:15px}.photos img{width:100%;border-radius:8px;display:block}
+.car{display:block;width:100%;max-width:640px;margin:0 auto 8px;border-radius:10px;background:#fff}
+.nuage{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 26px;padding:24px 10px;background:#fff;border-radius:12px;font-weight:700;line-height:1.35}
+.frb{direction:ltr;text-align:left;font-family:'Noto Serif',Georgia,serif}.frb li{margin-bottom:7px}.frb h3{direction:ltr}
+.check label{display:flex;gap:10px;align-items:flex-start;margin:0 0 9px;font-weight:400}.check input{margin-top:6px;flex:none;width:17px;height:17px}
+.conj th,.conj td{text-align:center}.conj .grp td{background:var(--l);font-weight:700}.conj .pr{font-weight:700}
+.deux{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.mots{display:flex;flex-wrap:wrap;gap:8px}.mots span{background:var(--l);border-radius:20px;padding:6px 14px}
+.lx{display:grid;grid-template-columns:minmax(150px,240px) 1fr;gap:10px;align-items:center;margin-bottom:9px}.lx span{direction:ltr;text-align:left;font-family:'Noto Serif',Georgia,serif}
+.trou input{display:inline-block;width:190px;padding:6px 10px;margin:0 4px}.trou p{margin:0 0 12px;line-height:2.2}
+.pf{border-radius:10px;padding:12px 16px;background:var(--l);margin-bottom:10px}
+@media (max-width:560px){.photos{gap:6px}.tab-content{padding:18px 14px}.lx{grid-template-columns:1fr;gap:3px}}
+@media print{.photos,.modele,.car{break-inside:avoid}.tab-content{page-break-after:auto!important}}
+
+/* Carte mentale : dessinée en 1587 x 1123, réduite à la largeur de la page */
+.cm{direction:ltr;overflow-x:auto;border-radius:12px;border:1px solid var(--l);background:#fff}
+.cm-b{position:relative;overflow:hidden;margin:0 auto;width:794px;height:562px}
+.cm-in{transform:scale(.5);transform-origin:0 0}
+.cm-in b{color:inherit}
+.trace p{margin:0 0 10px;font-size:18px;line-height:1.9}.trace ul{margin:0;padding-inline-start:24px;font-size:18px;line-height:1.9}
+@page{size:A4 landscape;margin:10mm}
+@media print{.trace .qb{padding:8px 16px;margin-bottom:10px}.trace .qb h3{margin-bottom:4px}.trace p,.trace ul{font-size:16px;line-height:1.6;margin-bottom:2px}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.header{display:none}#t1{padding:0!important}
+.lv-logo{margin-bottom:6px!important}.lv-logo img{width:200px!important}
+.cm{overflow:visible;border:0;break-after:page}.cm-b{width:872px!important;height:588px!important}.cm-in{transform:scale(.55)!important}}
+</style></head><body><div class="container"><div class="header"><h1>🏫 المدرسة الدّوليّة بقرطاج</h1><h2>المحور الثّاني : اللّغات</h2><p>مدخل إلى المحور : خريطة ذهنيّة · تواصل شفويّ</p></div>
+<div id="t1" class="tab-content active">
+<div class="cm" tabindex="0" role="region" aria-label="خريطة ذهنيّة: اللّغة، مفهومها ووظائفها واستعمالها في الفنّ"><div class="cm-b">
+<div class="cm-in" dir="rtl" style="position: relative; width: 1587px; height: 1123px; box-sizing: border-box; overflow: hidden; background-color: #ffffff; background-image: radial-gradient(#cfd8e3 1.4px, transparent 1.6px); background-size: 28px 28px; color: #1c2a3f; font-family: 'Playpen Sans Arabic', 'Cairo', sans-serif">
+
+<svg role="img" aria-label="من اللغة إلى السؤال الأول: مفهوم اللغة" width="110" height="80" viewBox="0 0 110 80" style="position: absolute; left: 948px; top: 352px; width: 110px; height: 80px; overflow: visible; fill: none; stroke: #1d5fb0; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round"><path d="M 0 74 Q 40 10 98 16"></path><path d="M 80 2 L 100 16 L 82 32"></path></svg>
+<svg role="img" aria-label="من اللغة إلى السؤال الثاني: وظائف اللغة" width="110" height="80" viewBox="0 0 110 80" style="position: absolute; left: 530px; top: 352px; width: 110px; height: 80px; overflow: visible; fill: none; stroke: #c2500c; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round"><path d="M 110 74 Q 70 10 12 16"></path><path d="M 30 2 L 10 16 L 28 32"></path></svg>
+<svg role="img" aria-label="من اللغة إلى السؤال الثالث: اللغة في الفن" width="40" height="100" viewBox="0 0 40 100" style="position: absolute; left: 774px; top: 558px; width: 40px; height: 100px; overflow: visible; fill: none; stroke: #14795a; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round"><path d="M 20 0 Q 34 44 20 90"></path><path d="M 6 74 L 20 93 L 36 76"></path></svg>
+<svg aria-hidden="true" width="1460" height="80" viewBox="0 0 1460 80" style="position: absolute; left: 64px; top: 742px; width: 1460px; height: 80px; overflow: visible; fill: none; stroke: #14795a; stroke-width: 3.5; stroke-linecap: round"><path d="M 730 0 Q 1290 6 1345 72"></path><path d="M 730 0 Q 1060 10 1099 72"></path><path d="M 730 0 Q 830 20 853 72"></path><path d="M 730 0 Q 630 20 607 72"></path><path d="M 730 0 Q 400 10 361 72"></path><path d="M 730 0 Q 170 6 115 72"></path></svg>
+
+<div style="position: absolute; left: 444px; top: 36px; width: 700px; margin: 0; text-align: center; font-family: 'Aref Ruqaa', serif; font-weight: 700; font-size: 66px; line-height: 100px"><span style="background: linear-gradient(transparent 56%, #ffe169 56%, #ffe169 88%, transparent 88%); padding: 0 18px">المحور الثاني: اللغات</span></div>
+<div style="position: absolute; left: 594px; top: 150px; width: 400px; height: 48px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2.5px dashed #1c2a3f; border-radius: 24px; background: #ffffff; font-size: 21px; font-weight: 600">النشاط اللغوي: تواصل شفوي</div>
+
+<div aria-hidden="true" style="position: absolute; left: 606px; top: 226px; font-size: 54px; line-height: 76px; color: #c2500c; font-family: 'Aref Ruqaa', serif; transform: rotate(-12deg)">ض</div>
+<div aria-hidden="true" style="position: absolute; left: 722px; top: 214px; font-size: 44px; line-height: 60px; color: #1d5fb0; transform: rotate(6deg)">A</div>
+<div aria-hidden="true" style="position: absolute; left: 832px; top: 212px; font-size: 44px; line-height: 60px; color: #14795a; transform: rotate(-6deg)">ñ</div>
+<div aria-hidden="true" style="position: absolute; left: 936px; top: 226px; font-size: 54px; line-height: 76px; color: #1d5fb0; font-family: 'Aref Ruqaa', serif; transform: rotate(10deg)">أ</div>
+
+<div style="position: absolute; left: 634px; top: 300px; width: 320px; height: 250px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #ffe169; border: 5px solid #1c2a3f; border-radius: 52% 48% 55% 45% / 48% 56% 44% 52%"><svg aria-hidden="true" width="110" height="74" viewBox="0 0 110 74" fill="none" stroke="#1c2a3f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8 Q34 2 62 7 Q68 24 62 40 Q46 45 32 42 L18 56 L20 42 Q8 41 7 36 Q3 22 8 8 Z" fill="#ffffff"></path><path d="M19 19 H50 M19 30 H41"></path><path d="M72 24 Q90 21 102 26 Q107 40 101 54 L100 68 L87 57 Q66 60 56 54" fill="none"></path><path d="M78 40 H92"></path></svg><span style="font-family: 'Aref Ruqaa', serif; font-weight: 700; font-size: 74px; line-height: 104px">اللغة</span></div>
+
+<div style="position: absolute; left: 1063px; top: 190px; width: 460px; height: 70px; margin: 0; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #1d5fb0; color: #ffffff; font-size: 28px; font-weight: 700; border-radius: 28px 10px 26px 12px / 12px 26px 10px 28px">1. ما هو مفهوم اللغة؟</div>
+<div style="position: absolute; left: 1063px; top: 282px; width: 460px; height: 176px; box-sizing: border-box; padding: 14px 24px; display: flex; align-items: center; background: #ffffff; border: 3.5px solid #1d5fb0; border-radius: 14px 34px 12px 30px / 30px 12px 34px 14px; font-size: 26px; line-height: 46px"><span>اللغة هي مجموعة من <b>الرموز المكتوبة أو المسموعة</b> التي يستعملها الإنسان <b>للتواصل</b>.</span></div>
+<div style="position: absolute; left: 1383px; top: 482px; width: 140px; height: 140px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: #e3eefb; border: 3px solid #1d5fb0; border-radius: 26px 12px 24px 14px / 14px 24px 12px 26px; font-size: 20px; line-height: 30px; font-weight: 600"><svg aria-hidden="true" width="60" height="60" viewBox="0 0 60 60" fill="none" stroke="#1c2a3f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 48 L16 34 L42 8 L52 18 L26 44 Z" fill="#ffe169"></path><path d="M36 14 L46 24 M16 34 L26 44 M8 54 Q26 50 50 54"></path></svg><span>رموز مكتوبة</span></div>
+<div style="position: absolute; left: 1223px; top: 482px; width: 140px; height: 140px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: #e3eefb; border: 3px solid #1d5fb0; border-radius: 12px 26px 14px 24px / 24px 14px 26px 12px; font-size: 20px; line-height: 30px; font-weight: 600"><svg aria-hidden="true" width="60" height="60" viewBox="0 0 60 60" fill="none" stroke="#1c2a3f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 24 Q14 6 30 6 Q46 7 45 24 Q44 32 37 37 Q33 41 33 47 Q31 55 23 53 Q17 51 17 45" fill="#ffe169"></path><path d="M22 25 Q22 14 30 14 Q38 15 36 24 Q34 30 28 32"></path><path d="M52 14 Q57 24 52 35"></path></svg><span>رموز مسموعة</span></div>
+<div style="position: absolute; left: 1063px; top: 482px; width: 140px; height: 140px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: #e3eefb; border: 3px solid #1d5fb0; border-radius: 24px 14px 26px 12px / 12px 26px 14px 24px; font-size: 20px; line-height: 30px; font-weight: 600"><svg aria-hidden="true" width="60" height="60" viewBox="0 0 60 60" fill="none" stroke="#1c2a3f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="28" r="8" fill="#ffe169"></circle><circle cx="44" cy="28" r="8" fill="#ffe169"></circle><path d="M4 54 Q5 41 16 41 Q27 41 28 54 M32 54 Q33 41 44 41 Q55 41 56 54"></path><path d="M18 12 Q30 4 42 12 M37 6 L43 12 L36 15"></path></svg><span>للتواصل</span></div>
+
+<div style="position: absolute; left: 64px; top: 190px; width: 460px; height: 70px; margin: 0; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #b84a09; color: #ffffff; font-size: 28px; font-weight: 700; border-radius: 10px 28px 12px 26px / 26px 12px 28px 10px">2. ما هي وظائف اللغة؟</div>
+<div style="position: absolute; left: 64px; top: 282px; width: 460px; height: 136px; box-sizing: border-box; padding: 10px 20px; display: flex; align-items: center; gap: 16px; background: #ffffff; border: 3.5px solid #c2500c; border-radius: 34px 14px 30px 12px / 12px 30px 14px 34px; font-size: 20px; line-height: 34px"><svg aria-hidden="true" width="66" height="66" viewBox="0 0 66 66" style="flex: none" fill="none" stroke="#1c2a3f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10 Q24 5 42 10 Q46 22 42 32 Q32 36 22 34 L12 44 L13 33 Q4 30 6 10 Z" fill="#ffd9bd"></path><path d="M50 26 Q60 27 61 32 Q63 44 58 50 L59 60 L48 52 Q36 54 28 48"></path><path d="M16 18 H33 M16 26 H27"></path></svg><span><b style="font-size: 25px; color: #a8430a">التواصل</b><br>يستعمل الإنسان اللغة ليتواصل مع غيره في الحياة اليومية.</span></div>
+<div style="position: absolute; left: 64px; top: 436px; width: 460px; height: 232px; box-sizing: border-box; padding: 12px 20px; display: flex; align-items: center; gap: 16px; background: #ffffff; border: 3.5px solid #c2500c; border-radius: 14px 32px 12px 34px / 32px 14px 34px 12px; font-size: 19px; line-height: 32px"><svg aria-hidden="true" width="66" height="66" viewBox="0 0 66 66" style="flex: none" fill="none" stroke="#1c2a3f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M33 6 Q8 8 7 32 Q8 58 32 59 Q41 58 37 49 Q34 41 44 41 Q59 42 59 30 Q56 7 33 6 Z" fill="#ffd9bd"></path><circle cx="21" cy="24" r="4" fill="#c2500c"></circle><circle cx="35" cy="17" r="4" fill="#1d5fb0"></circle><circle cx="47" cy="27" r="4" fill="#14795a"></circle><circle cx="20" cy="41" r="4" fill="#ffe169"></circle></svg><span><b style="font-size: 25px; color: #a8430a">التعبير الفني</b><br>يستعمل الإنسان اللغة بطريقة فنية للتعبير عن <b>آرائه ومواقفه</b>، وعن <b>مشاعره وأحاسيسه</b>، أو <b>للدفاع عن قضية ما</b>: الحرية، التسامح، الحفاظ على البيئة...</span></div>
+
+<div style="position: absolute; left: 554px; top: 664px; width: 480px; height: 74px; margin: 0; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #14795a; color: #ffffff; font-size: 28px; font-weight: 700; border-radius: 28px 12px 26px 10px / 10px 26px 12px 28px">3. كيف نستعمل اللغة في الفن؟</div>
+
+<div style="position: absolute; left: 1296px; top: 822px; width: 226px; height: 220px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center; background: #e2f4ec; border: 3.5px solid #14795a; border-radius: 30px 12px 28px 14px / 14px 28px 12px 30px; font-size: 20px; line-height: 34px"><svg aria-hidden="true" width="84" height="76" viewBox="0 0 84 76" fill="none" stroke="#1c2a3f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M42 18 Q26 6 6 12 V62 Q26 56 42 68 Q58 56 78 62 V12 Q58 6 42 18 Z" fill="#ffffff"></path><path d="M42 18 V68 M15 25 Q24 23 33 28 M15 38 Q24 36 33 41 M51 28 Q60 23 69 25 M51 41 Q60 36 69 38"></path></svg><span><b style="font-size: 27px">الأدب</b><br>الشعر والنثر</span></div>
+<div style="position: absolute; left: 1050px; top: 822px; width: 226px; height: 220px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; background: #e2f4ec; border: 3.5px solid #14795a; border-radius: 12px 30px 14px 28px / 28px 14px 30px 12px; font-size: 27px; line-height: 40px; font-weight: 700"><svg aria-hidden="true" width="84" height="84" viewBox="0 0 84 84" fill="none" stroke="#1c2a3f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M74 6 L46 34 L38 54 L58 46 L80 14 Z" fill="#ffe169"></path><path d="M38 54 L48 44"></path><path d="M34 58 Q16 50 9 62 Q7 76 28 76 Q52 76 66 66"></path><circle cx="34" cy="42" r="2.5" fill="#1c2a3f"></circle></svg><span>الكاليغرافي</span></div>
+<div style="position: absolute; left: 804px; top: 822px; width: 226px; height: 220px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; background: #e2f4ec; border: 3.5px solid #14795a; border-radius: 28px 14px 30px 12px / 12px 30px 14px 28px; font-size: 27px; line-height: 40px; font-weight: 700"><svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" fill="none" stroke="#1c2a3f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M46 22 Q66 28 90 20 Q93 58 68 78 Q50 70 45 50" fill="#ffffff"></path><path d="M6 8 Q30 16 52 6 Q58 44 32 62 Q8 48 6 8 Z" fill="#ffe169"></path><path d="M17 25 Q21 21 25 25 M35 24 Q39 20 43 23 M19 39 Q31 50 42 37 M62 40 H68 M77 39 H83 M61 62 Q70 53 78 61"></path></svg><span>المسرح</span></div>
+<div style="position: absolute; left: 558px; top: 822px; width: 226px; height: 220px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; background: #e2f4ec; border: 3.5px solid #14795a; border-radius: 14px 28px 12px 30px / 30px 12px 28px 14px; font-size: 27px; line-height: 40px; font-weight: 700"><svg aria-hidden="true" width="90" height="84" viewBox="0 0 90 84" fill="none" stroke="#1c2a3f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="24" r="17" fill="#ffe169"></circle><path d="M20 37 L44 36 L38 76 H28 Z" fill="#ffffff"></path><path d="M17 20 Q32 27 48 19 M32 8 V40"></path><path d="M64 46 V16 L82 11 V40"></path><circle cx="59" cy="47" r="5.5" fill="#1c2a3f"></circle><circle cx="77" cy="41" r="5.5" fill="#1c2a3f"></circle></svg><span>الغناء</span></div>
+<div style="position: absolute; left: 312px; top: 822px; width: 226px; height: 220px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; background: #e2f4ec; border: 3.5px solid #14795a; border-radius: 30px 14px 28px 12px / 12px 28px 14px 30px; font-size: 27px; line-height: 40px; font-weight: 700"><svg aria-hidden="true" width="92" height="84" viewBox="0 0 92 84" fill="none" stroke="#1c2a3f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 36 H84 V78 H8 Z" fill="#ffffff"></path><path d="M8 34 L6 20 L80 5 L83 19 Z" fill="#ffe169"></path><path d="M22 17 L30 29 M42 13 L50 25 M61 9 L69 21"></path><path d="M39 47 L57 57 L39 68 Z" fill="#14795a"></path></svg><span>السينما</span></div>
+<div style="position: absolute; left: 66px; top: 822px; width: 226px; height: 220px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: #ffffff; border: 3.5px dashed #14795a; border-radius: 12px 28px 14px 30px / 30px 14px 28px 12px; font-size: 64px; line-height: 70px; font-weight: 700; color: #14795a">...</div>
+</div>
+</div></div>
+<div style="height:25px" aria-hidden="true"></div>
+<div class="trace">
+<div class="qb"><h3><span class="qn">1</span> ما هو مفهوم اللّغة؟</h3><p>اللّغة هي مجموعة من الرّموز المكتوبة أو المسموعة الّتي يستعملها الإنسان للتّواصل.</p></div>
+<div class="qb"><h3><span class="qn">2</span> ما هي وظائف اللّغة؟</h3><p>للّغة وظائف عديدة، أهمّها:</p><ul><li><b>التّواصل:</b> يستعمل الإنسان اللّغة ليتواصل مع غيره في الحياة اليوميّة.</li><li><b>التّعبير الفنّيّ:</b> يستعمل الإنسان اللّغة بطريقة فنّيّة للتّعبير عن آرائه ومواقفه، وكذلك للتّعبير عن مشاعره وأحاسيسه، أو للدّفاع عن قضيّة ما، مثل الحرّيّة والتّسامح والحفاظ على البيئة...</li></ul></div>
+<div class="qb"><h3><span class="qn">3</span> كيف نستعمل اللّغة في الفنّ؟</h3><p>نستعمل اللّغة في الكثير من الفنون، مثل:</p><ul><li>الأدب: الشّعر والنّثر</li><li>الكاليغرافي</li><li>المسرح</li><li>الغناء</li><li>السّينما</li><li>...</li></ul></div>
+</div>
+</div>
+<button type="button" class="btn-print" onclick="window.print()">🖨️ طباعة / حفظ كملفّ PDF</button></div><script>function openTab(e,id){document.querySelectorAll('.tab-content').forEach(function(t){t.classList.remove('active')});document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active')});document.getElementById(id).classList.add('active');e.currentTarget.classList.add('active');}
+function fit(t){t.style.height='auto';t.style.height=t.scrollHeight+'px'}
+document.querySelectorAll('textarea').forEach(function(t){t.addEventListener('input',function(){fit(t)})});
+window.addEventListener('beforeprint',function(){document.querySelectorAll('textarea').forEach(fit)});(function(){var c=document.querySelector('.cm'),b=c.querySelector('.cm-b'),i=c.querySelector('.cm-in');
+function r(){var k=Math.max(.5,c.clientWidth/1587);b.style.width=1587*k+'px';b.style.height=1123*k+'px';i.style.transform='scale('+k+')';c.scrollLeft=(c.scrollWidth-c.clientWidth)/2}
+r();window.addEventListener('resize',r)})();</script><script src="progression.js"></script><script src="nav.js"></script>
+</body></html>

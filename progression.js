@@ -8,6 +8,7 @@
    s'affichent « أُنجز في القسم » (fait en classe).
    type : "fiche" (ورقة عمل), "jeu" (لعبة), "eval" (تقييم), "methodo" (منهجيّة), "lien"
    outils (facultatif, par niveau) : fragment « أدوات منهجيّة » indépendant des axes
+   intro:true : rubrique « مدخل إلى المحور » en tête d'axe, sans numéro de séquence
    acts : activités langagières de la fiche (affichées en étiquettes)
    ===================================================================== */
 window.NIVEAUX = [
@@ -35,6 +36,9 @@ window.NIVEAUX = [
       { ar:"الأنشطة المدرسيّة صدى للحياة الاجتماعيّة", fr:"Les évènements organisés à l'école : l'écho de la vie sociale", res:[] },
       { ar:"اكتشاف عالم المهن (بطاقة التّربّص)", fr:"Découverte du monde des métiers (fiche du stage en 3e)", res:[] } ]},
     { ar:"اللّغات", fr:"Langages", seqs:[
+      { intro:true, ar:"مدخل إلى المحور", fr:"Introduction à l'axe", res:[
+        { type:"fiche", ar:"خريطة ذهنيّة: اللّغة، مفهومها ووظائفها", href:"3e-carte-mentale-langages.html",
+          acts:["تواصل شفويّ","المعجم"] } ]},
       { ar:"الفنّ: مدرسة تونس في الرّسم", fr:"L'art : l'école de Tunis en peinture", res:[] },
       { ar:"الغرافيتي", fr:"Le graffiti", res:[
         { type:"fiche", ar:"ورقة العمل: الغرافيتي، فنّ التّعبير والتّمرّد", href:"3e-fiche-graffiti.html",
