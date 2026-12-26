@@ -32,22 +32,17 @@ window.NIVEAUX = [
         { type:"fiche", ar:"ورقة العمل: المدرسة الحديثة، مدرستي", href:"3e-fiche-ecole-moderne.html",
           acts:["فهم المسموع","فهم المكتوب","الإنتاج الكتابيّ"] },
         { type:"fiche", ar:"بطاقة المعجم: معجمي لوصف مدرستي", href:"3e-fiche-lexique-ecole.html",
-          acts:["المعجم","الإنتاج الكتابيّ"] } ]},
-      { ar:"الأنشطة المدرسيّة صدى للحياة الاجتماعيّة", fr:"Les évènements organisés à l'école : l'écho de la vie sociale", res:[] },
-      { ar:"اكتشاف عالم المهن (بطاقة التّربّص)", fr:"Découverte du monde des métiers (fiche du stage en 3e)", res:[] } ]},
+          acts:["المعجم","الإنتاج الكتابيّ"] } ]} ]},
     { ar:"اللّغات", fr:"Langages", seqs:[
       { intro:true, ar:"مدخل إلى المحور", fr:"Introduction à l'axe", res:[
         { type:"fiche", ar:"خريطة ذهنيّة: اللّغة، مفهومها ووظائفها", href:"3e-carte-mentale-langages.html",
           acts:["تواصل شفويّ"] },
         { type:"fiche", ar:"بطاقة المعجم: اللّغات، عربيّ - فرنسيّ بالصّور", href:"3e-fiche-lexique-langages.html",
           acts:["المعجم"] } ]},
-      { ar:"الفنّ: مدرسة تونس في الرّسم", fr:"L'art : l'école de Tunis en peinture", res:[] },
-      { ar:"الغرافيتي", fr:"Le graffiti", res:[
+      { ar:"الفنون", fr:"Les arts", res:[
         { type:"fiche", ar:"ورقة العمل: الغرافيتي، فنّ التّعبير والتّمرّد", href:"3e-fiche-graffiti.html",
           acts:["فهم المكتوب","أتوسّع","الإنتاج الكتابيّ"] } ]},
-      { ar:"الشّعر: الغزل", fr:"La poésie : discours amoureux", res:[] },
-      { ar:"الموسيقى لغة كونيّة: الأناشيد الوطنيّة والأغنية العربيّة الكلاسيكيّة والمعاصرة", fr:"La musique : langage universel", res:[] },
-      { ar:"الفنّ الملتزم: الموسيقى والمسرح والكاريكاتير", fr:"L'art engagé : musique, théâtre, caricature", res:[] } ]},
+      { ar:"الكاريكاتير", fr:"La caricature", res:[] } ]},
     { ar:"لقاءات مع ثقافات أخرى", fr:"Rencontres avec d'autres cultures", seqs:[
       { ar:"الإرث العربيّ في صقلّية: العمارة والطّبخ واللّغة والعادات", fr:"L'héritage arabe en Sicile", res:[] },
       { ar:"أعلام الحضارة العربيّة: ابن سينا، أبو بكر الرّازي، ابن الهيثم، ابن الجزّار", fr:"Figures emblématiques de la civilisation arabe", res:[] },
