@@ -94,6 +94,8 @@ window.NIVEAUX = [
    ]},
  { id:"terminale", ar:"القسم النّهائيّ", fr:"Terminale", couleur:"var(--ocre)",
    outils:{ ar:"أدوات منهجيّة", fr:"Méthodologie", res:[
+     { type:"lien", ar:"Progression annuelle", href:"terminale-progression.html",
+       acts:["LVA","LVB","LVC"] },
      { type:"methodo", ar:"منهجيّة التّقرير (Compte rendu) وجدول أدوات الرّبط", href:"terminale-methodologie-compte-rendu.html",
        acts:["التّقديم","الجوهر","الخلاصة","أدوات الرّبط"] } ]},
    axes:[
