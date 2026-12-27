@@ -55,6 +55,8 @@ window.NIVEAUX = [
  { id:"premiere", ar:"القسم الأوّل", fr:"Première", couleur:"var(--vert)",
    /* outils : fragment indépendant des axes (méthodologie, fiches-outils) */
    outils:{ ar:"أدوات منهجيّة", fr:"Méthodologie", res:[
+     { type:"lien", ar:"التّدرّج السّنويّ المفصّل", href:"premiere-progression.html",
+       acts:["LVA","LVB","LVC"] },
      { type:"methodo", ar:"منهجيّة التّقرير (Compte rendu) وجدول أدوات الرّبط", href:"premiere-methodologie-compte-rendu.html",
        acts:["التّقديم","الجوهر","الخلاصة","أدوات الرّبط"] } ]},
    axes:[
