@@ -1,0 +1,49 @@
+/* Habillage commun des fiches et des jeux (écran seulement : les PDF ne changent pas).
+   Chargé après le <style> de chaque page. La couleur suit le niveau : <html data-niv="3e|premiere|terminale">. */
+@import url("https://fonts.googleapis.com/css2?family=Alexandria:wght@600;700&display=swap");
+:root{--n1:#1b46dc;--n2:#081872;--nt:#1b46dc;--nd:#e9eeff}
+:root[data-niv=premiere]{--n1:#04765a;--n2:#013a35;--nt:#04765a;--nd:#e0f5ee}
+:root[data-niv=terminale]{--n1:#a15600;--n2:#4a2000;--nt:#a15600;--nd:#fff0d3}
+:root,:root[data-theme=light]{--p:var(--n2);--s:var(--n1);--v:var(--n1);--vt:var(--nt);--bg:#f0f3ff;--card:#fff;--tx:#0b1446;--in:#fff;--l:#e3e8f8;--mut:#4f587f}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){--s:var(--nt);--bg:#070d30;--card:#0d1647;--tx:#eef1ff;--in:#121d5a;--l:#26316f;--mut:#aab4e0;--nt:#8accff;--nd:#16236b}
+  :root[data-niv=premiere]:not([data-theme=light]){--nt:#6fe8bf;--nd:#0b3d4a}
+  :root[data-niv=terminale]:not([data-theme=light]){--nt:#ffc24b;--nd:#3a2a3a}
+}
+:focus-visible{outline:3px solid #ff7a1a;outline-offset:2px}
+.container{border-radius:24px;box-shadow:none}
+/* En-tête : arcs d'astrolabe aux couleurs du niveau */
+.header,.wrap>.hero{position:relative;border:0;border-radius:24px;color:#fff;box-shadow:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300' fill='none' stroke='%23fff'%3E%3Ccircle cx='150' cy='150' r='142' stroke-opacity='.45' stroke-width='9' stroke-dasharray='1.500 6'/%3E%3Cg stroke-opacity='.3' stroke-width='2'%3E%3Ccircle cx='150' cy='150' r='134'/%3E%3Ccircle cx='150' cy='150' r='98'/%3E%3Ccircle cx='150' cy='150' r='60'/%3E%3C/g%3E%3Cpath d='M150 150 250 92' stroke='%23ffc24b' stroke-width='6' stroke-linecap='round'/%3E%3Cg stroke='none' fill='%23ffc24b'%3E%3Ccircle cx='150' cy='150' r='11'/%3E%3Ccircle cx='235' cy='101' r='10'/%3E%3C/g%3E%3C/svg%3E") left -70px center/300px no-repeat,
+  linear-gradient(200deg,var(--n1),var(--n2))}
+.container>.header{border-radius:0;padding:34px 20px}
+.header h1,.wrap>.hero h1{font-family:'Alexandria','Tajawal',Arial,sans-serif;font-weight:600}
+.header h2{color:#fff}
+.name-box{background:var(--nd);color:var(--tx)}
+.qb{border-radius:18px;border-color:var(--l)}
+.qb h3{color:var(--tx)}
+.qn{background:var(--n1)}
+input[type=text],textarea,select{border-radius:12px}
+input:focus,textarea:focus,select:focus{border-color:var(--nt)}
+/* Onglets */
+.tabs{gap:6px;padding:10px;border:0;background:var(--nd)}
+.tab-btn{border:0;border-radius:14px;color:var(--tx);padding:13px}
+.tab-btn:hover{color:var(--nt);border-color:transparent;background:var(--card)}
+.tab-btn.active,.tab-btn.active:hover{background:var(--n1);color:#fff;border-color:transparent}
+.consigne{background:var(--nd);color:var(--tx);border-radius:14px}
+.pills label:has(input:checked),.mcq .opts label:has(input:checked){background:var(--n1)}
+.sujet{border-radius:18px}.sujet:hover{border-color:var(--nt)}.sujet .ty{background:var(--n1)}
+.reading,.modele,.astuce,.tip,.bios{border-radius:18px}
+.btn-print{background:var(--n1)}
+.btn-print:hover{filter:brightness(1.12)}
+/* pas de dessin derrière le texte : petits écrans, ou en-tête avec un texte à gauche */
+@media (max-width:760px){.header,.wrap>.hero{background:linear-gradient(200deg,var(--n1),var(--n2))}}
+.wrap>.hero:has(>.fr){background:linear-gradient(200deg,var(--n1),var(--n2))}
+
+/* Jeux : même nuit étoilée que l'accueil */
+:root:has(.hud){color-scheme:dark;--bg:#070d30;--panel:#101b5c;--line:#3348b4;--tx:#eef1ff;--mut:#aab4e0;--acc:#ffc24b}
+body:has(.hud){background:linear-gradient(200deg,#1233c6,#081872 55%,#070d30) fixed}
+.wrap:has(.hud) h1{font-family:'Alexandria','Tajawal',Arial,sans-serif;text-shadow:none}
+.wrap:has(.hud) .mis{background:var(--panel)}
+.wrap:has(.hud) .btn.s,.wrap:has(.hud) .btn.mv{background:#1d2f94}
+.wrap:has(.hud) :is(input[type=text],textarea,.res div,.fact,.bar){background:#070d30}
