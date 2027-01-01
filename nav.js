@@ -29,6 +29,14 @@
     });
   });
 
+  // Habillage commun : ajouté ici aux nouvelles pages qui ne l'ont pas encore
+  if (niveau && !document.documentElement.dataset.niv) document.documentElement.dataset.niv = niveau.id;
+  if (!document.querySelector('link[href="theme.css"]')) {
+    var theme = document.createElement("link");
+    theme.rel = "stylesheet"; theme.media = "screen"; theme.href = "theme.css";
+    document.head.appendChild(theme);
+  }
+
   var accueil = "index.html";
   var prec = niveau && !outil && pos > 0 ? liste[pos - 1] : null;
   var suiv = niveau && !outil && pos < liste.length - 1 ? liste[pos + 1] : null;
@@ -56,14 +64,14 @@
   var racine = hote.attachShadow ? hote.attachShadow({ mode: "open" }) : hote;
   racine.innerHTML =
     "<style>" +
-    ":host{--bleu:#1f5aa6;--vert:#1d6e5f;--ocre:#a8741c;all:initial}" +
+    ":host{--bleu:#1b46dc;--vert:#04765a;--ocre:#a15600;all:initial}" +
     "nav{position:fixed;z-index:2147483000;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);" +
-    "display:flex;align-items:center;gap:2px;padding:5px;border-radius:40px;background:#16243bf2;color:#fff;direction:rtl;" +
+    "display:flex;align-items:center;gap:2px;padding:5px;border-radius:40px;background:#081872;color:#fff;direction:rtl;" +
     "font:600 15px/1.2 'Tajawal','Noto Naskh Arabic',Arial,sans-serif;box-shadow:0 10px 30px -8px #0008,0 0 0 1px #ffffff1f;max-width:calc(100vw - 16px)}" +
     ".b{display:flex;align-items:center;gap:7px;padding:9px 14px;border-radius:30px;color:#fff;text-decoration:none;white-space:nowrap}" +
-    "a.b:hover{background:#ffffff1f}a.b:focus-visible{outline:3px solid #f0b429;outline-offset:1px}" +
+    "a.b:hover{background:#ffffff1f}a.b:focus-visible{outline:3px solid #ff7a1a;outline-offset:1px}" +
     ".b.off{opacity:.35}" +
-    ".niv{background:var(--c,#1f5aa6)}a.niv:hover{background:var(--c,#1f5aa6);filter:brightness(1.12)}" +
+    ".niv{background:var(--c,#1b46dc)}a.niv:hover{background:var(--c,#1b46dc);filter:brightness(1.12)}" +
     ".sep{width:1px;height:22px;background:#ffffff2e;margin:0 3px}" +
     "@media (max-width:560px){.b .t{display:none}.b{padding:10px 13px}.niv .t{display:inline}}" +
     "@media (max-width:360px){.niv .t{display:none}}" +
@@ -76,7 +84,7 @@
     bouton(lienNiveau, ico.porte, esc(nomNiveau), "العودة إلى " + nomNiveau + " / Retour au niveau", "niv") +
     bouton(suiv && suiv.r.href, ico.suiv, "التّالي", suiv ? "التّالي: " + suiv.r.ar : "") +
     "</nav>";
-  if (niveau) hote.style.setProperty("--c", niveau.couleur.replace(/^var\((--\w+)\)$/, function (m, v) { return { "--bleu": "#1f5aa6", "--vert": "#1d6e5f", "--ocre": "#a8741c" }[v] || "#1f5aa6"; }));
+  if (niveau) hote.style.setProperty("--c", niveau.couleur.replace(/^var\((--\w+)\)$/, function (m, v) { return { "--bleu": "#1b46dc", "--vert": "#04765a", "--ocre": "#a15600" }[v] || "#1b46dc"; }));
 
   // Espace en bas de page pour que la barre ne cache pas la fin du contenu
   var cale = document.createElement("div");
